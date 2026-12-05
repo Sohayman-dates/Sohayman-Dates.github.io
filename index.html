@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>  تمور صهيمان       </title>
+    <title>  الجديد       </title>
     
     <!-- خطوط عربية فاخرة من Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,62 +135,66 @@
             animation: pulse-ring 2s infinite;
         }
 
-        /* تحسين قابلية القراءة على الهواتف */
+        /* تحسين قابلية القراءة وتوازن المقاسات على الهواتف */
         @media (max-width: 640px) {
-            body { font-size: 17px; }
-            p, li, label, input, select, textarea { font-size: 16px; }
-            .product-card h3 { font-size: 1.25rem; }
-            .product-card p { font-size: 1rem; }
-            .product-card button, #category-tabs button { font-size: 1rem; }
-            header i, footer i { font-size: 1.25rem; }
+            body { font-size: 14.5px; }
+            p, li, label, input, select, textarea { font-size: 13.5px; }
+            .product-card h3 { font-size: 1.05rem; }
+            .product-card p { font-size: 0.88rem; }
+            .product-card button, #category-tabs button { font-size: 0.88rem; }
+            header i, footer i { font-size: 1rem; }
             .glass-royal-nav .logo-ring-glow { background-color: #0B3B1E !important; }
-            .glass-royal-nav .fa-bars { font-size: 1.8rem; }
-            .product-card .product-open-hint { font-size: .9rem; }
+            .product-card .product-open-hint { font-size: .8rem; }
 
-            /* تكبير أبعاد الستريب العلوي واللوجو والنصوص والسلة على الموبايل */
+            /* أبعاد متوازنة ومريحة للستريب العلوي واللوجو والنصوص والسلة على الموبايل */
             .glass-royal-nav > div:first-child > div:first-child {
-                height: 5.75rem;
-                padding-top: 0.35rem;
-                padding-bottom: 0.35rem;
+                height: 4.5rem;
+                padding-top: 0.25rem;
+                padding-bottom: 0.25rem;
+                gap: 0.5rem;
             }
             .glass-royal-nav .logo-ring-glow {
-                width: 4.25rem !important;
-                height: 4.25rem !important;
+                width: 2.85rem !important;
+                height: 2.85rem !important;
             }
             .glass-royal-nav .font-amiri {
-                font-size: 1.85rem !important;
+                font-size: 1.35rem !important;
                 line-height: 1.1 !important;
             }
             .glass-royal-nav a span.text-\[11px\] {
-                font-size: 0.85rem !important;
+                font-size: 0.68rem !important;
+            }
+            .glass-royal-nav button[aria-label="القائمة"] {
+                padding: 0.45rem 0.6rem !important;
+                border-radius: 0.75rem !important;
             }
             .glass-royal-nav .fa-bars {
-                font-size: 1.95rem !important;
+                font-size: 1.25rem !important;
             }
             .glass-royal-nav button[aria-label="سلة المشتريات"] {
-                padding: 0.85rem 1rem !important;
-                border-radius: 1.15rem !important;
+                padding: 0.5rem 0.65rem !important;
+                border-radius: 0.85rem !important;
             }
             .glass-royal-nav .fa-bag-shopping {
-                font-size: 1.65rem !important;
+                font-size: 1.15rem !important;
             }
             #cart-badge {
-                width: 1.85rem !important;
-                height: 1.85rem !important;
-                font-size: 1rem !important;
-                top: -0.45rem !important;
-                left: -0.45rem !important;
+                width: 1.3rem !important;
+                height: 1.3rem !important;
+                font-size: 0.72rem !important;
+                top: -0.3rem !important;
+                left: -0.3rem !important;
             }
 
-            /* تكبير القائمة المنسدلة لتأخذ عرض الشاشة وتكبير خطوطها */
+            /* القائمة المنسدلة بعرض الشاشة وحجم خط متناسق مع الموبايل */
             #mobile-menu {
                 width: 100% !important;
-                padding: 1rem 1.25rem 1.5rem !important;
+                padding: 0.75rem 1rem 1.1rem !important;
             }
             #mobile-menu a {
-                font-size: 1.3rem !important;
-                line-height: 1.5 !important;
-                padding: 0.85rem 1rem !important;
+                font-size: 0.98rem !important;
+                line-height: 1.4 !important;
+                padding: 0.6rem 0.85rem !important;
             }
 
             /* ضبط مقاسات ومسافات الأعمدة التلاتة في الفوتر على الموبايل */
@@ -198,26 +202,26 @@
                 min-width: 0;
             }
             footer .grid-cols-3 h4 {
-                font-size: 0.9rem !important;
-                margin-bottom: 0.5rem !important;
+                font-size: 0.82rem !important;
+                margin-bottom: 0.4rem !important;
             }
             footer .grid-cols-3 p,
             footer .grid-cols-3 li,
             footer .grid-cols-3 span {
-                font-size: 0.72rem !important;
-                line-height: 1.45 !important;
+                font-size: 0.68rem !important;
+                line-height: 1.4 !important;
                 word-break: break-word;
             }
             footer .grid-cols-3 .font-amiri {
-                font-size: 1.15rem !important;
+                font-size: 1.05rem !important;
             }
             footer .grid-cols-3 .w-12.h-12 {
-                width: 2.25rem !important;
-                height: 2.25rem !important;
+                width: 2rem !important;
+                height: 2rem !important;
             }
             footer .grid-cols-3 .w-10.h-10 {
-                width: 1.85rem !important;
-                height: 1.85rem !important;
+                width: 1.65rem !important;
+                height: 1.65rem !important;
             }
         }
     </style>
