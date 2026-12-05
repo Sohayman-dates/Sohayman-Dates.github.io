@@ -146,18 +146,19 @@
         .product-card button { cursor: pointer; }
         #product-details-modal { z-index: 80; }
     </style>
+    
 </head>
 <body class="antialiased selection:bg-gold selection:text-royal-dark">
 
-    <!-- الشريط العلوي الترويجي (أخضر ملكي داكن مع شريط ذهبي رفيع) -->
-    <div class="bg-royal-deep text-ivory text-base sm:text-sm py-2 px-4 text-center relative z-50 border-b border-gold/40">
+    <!-- الشريط العلوي الترويجي (أخضر ملكي داكن مع شريط ذهبي رفيع)    <div class="bg-royal-deep text-ivory text-base sm:text-sm py-2 px-4 text-center relative z-50 border-b border-gold/40">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <span class="hidden md:inline-flex items-center gap-1.5 text-gold-light font-semibold">
                 <i class="fa-solid fa-crown text-gold"></i> تمور صهيمان • تمور آند مووور
             </span>
             <p class="mx-auto font-medium text-ivory/95">
                 شحن مجاني للطلبات فوق <span id="free-shipping-banner-amount" class="text-gold-light font-bold">1,000 ج.م</span> • تغليف ملكي فاخر يحفظ الطزاجة
-            </p>
+            </p> -->
+
             <!-- مبدل العملة (جنيه مصري / ريال سعودي) -->
            <!--<div class="flex items-center gap-2 mx-auto md:mx-0">
                 <span class="text-ivory/70 text-base">العملة:</span>
@@ -200,8 +201,8 @@
 
 
 
-
-                    <div>
+<!--الشريط الاول  اللي فوق -->
+                        <div>
                         <span class="font-amiri text-2xl sm:text-3xl font-bold gold-metallic-text tracking-wide block leading-none">تمور صهيمان</span>
                         <div class="flex items-center gap-1.5 mt-1">
                             <span class="h-[1px] w-3 bg-gold/60"></span>
@@ -211,7 +212,6 @@
                         </div>
                     </div>
                 </a>
-
                 <!-- روابط الأقسام (Desktop) -->
                 <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-ivory">
                     <a href="#products-section" onclick="filterProducts('dates')" class="hover:text-gold-light transition py-2">التمور الفاخرة</a>
@@ -253,15 +253,15 @@
         </div>
 
         <!-- قائمة الموبايل المنسدلة -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-royal-dark text-ivory border-t border-gold/30 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
-            <a href="#products-section" onclick="filterProducts('all'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">جميع المنتجات</a>
-            <a href="#products-section" onclick="filterProducts('dates'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">التمور الفاخرة</a>
-            <a href="#products-section" onclick="filterProducts('nuts'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">المكسرات المحمصة</a>
-            <a href="#products-section" onclick="filterProducts('honey-oils'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">العسل والزيوت الطبيعية</a>
-            <a href="#products-section" onclick="filterProducts('coffee'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">البن والقهوة العربي</a>
-            <a href="#products-section" onclick="filterProducts('gulf'); toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold hover:bg-royal-light">المنتجات الخليجية</a>
-            <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl font-bold text-gold-light bg-gold/15 border border-gold/30">بوكسات الضيافة والهدايا</a>
-        </div>
+<div id="mobile-menu" class="hidden lg:hidden w-full bg-royal-dark text-ivory border-t-2 border-gold/40 px-5 pt-4 pb-6 space-y-3 shadow-2xl">
+    <a href="#products-section" onclick="filterProducts('all'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">جميع المنتجات</a>
+    <a href="#products-section" onclick="filterProducts('dates'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">التمور الفاخرة</a>
+    <a href="#products-section" onclick="filterProducts('nuts'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المكسرات المحمصة</a>
+    <a href="#products-section" onclick="filterProducts('honey-oils'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">العسل والزيوت الطبيعية</a>
+    <a href="#products-section" onclick="filterProducts('coffee'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">البن والقهوة العربي</a>
+    <a href="#products-section" onclick="filterProducts('gulf'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المنتجات الخليجية</a>
+    <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold text-gold-light bg-gold/15 border border-gold/40 transition">بوكسات الضيافة والهدايا</a>
+</div>
     </header>
 
     <!-- القسم الرئيسي (Royal Emerald Hero Section مع الشعار الدائري المتوهج) -->
@@ -287,11 +287,13 @@
                 
                 <!-- النصوص وأزرار الدعوة لاتخاذ إجراء -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/50 text-gold-light text-base sm:text-sm font-bold shadow-sm">
+
+                    <!-- <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/50 text-gold-light text-base sm:text-sm font-bold shadow-sm">
                         <i class="fa-solid fa-crown text-gold"></i>
                         <span>تمور صهيمان • تمور آند مووور</span>
                     </div>
-                    
+                    -->
+
                     <h2 class="font-amiri text-4xl sm:text-4xl lg:text-4xl font-bold leading-tight text-white">
                         فخامة الضيافة الخليجية 
                         <br>
@@ -307,10 +309,11 @@
                             <span>تصفح المتجر الآن</span>
                             <i class="fa-solid fa-arrow-left"></i>
                         </a>
-                        <a href="#gift-boxes" class="px-8 py-4 rounded-2xl bg-royal-dark/70 hover:bg-royal-dark border-2 border-gold/60 text-gold-light font-bold text-base backdrop-blur-sm transition flex items-center gap-2">
+                        <!-- <a href="#gift-boxes" class="px-8 py-4 rounded-2xl bg-royal-dark/70 hover:bg-royal-dark border-2 border-gold/60 text-gold-light font-bold text-base backdrop-blur-sm transition flex items-center gap-2">
                             <i class="fa-solid fa-gift text-gold"></i>
                             <span>اطلب بوكس الضيافة</span>
-                        </a>
+                        </a>-->
+
                     </div>
 
                     <!-- إحصائيات سريعة للثقة -->
@@ -669,7 +672,7 @@
     <!-- التذييل (Royal Forest Green Footer بإطار ذهبي) -->
     <footer class="bg-royal-deep text-ivory pt-16 pb-8 border-t-4 border-gold">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-gold/20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-12 border-b border-gold/20">
                 
                 <!-- عن المتجر والشعار -->
                 <div class="space-y-4">
@@ -681,12 +684,12 @@
         class="w-full h-full object-cover"
     >
 </div>
-
-                        <div>
+                    <div>
                             <span class="font-amiri text-3xl font-bold gold-metallic-text block leading-none">تمور صهيمان</span>
                             <span class="text-base text-gold-light font-bold">تمور آند مووور</span>
                         </div>
                     </div>
+
                     <p class="text-sm text-ivory/75 leading-relaxed">
                         وجهتكم الأولى لأفخر أنواع التمور الخليجية، المكسرات الطازجة، العسل الجبلي الأصلي، الزيوت الطبيعية، والبن العربي الفاخر
                     <div class="flex items-center gap-3 pt-2">
@@ -711,25 +714,28 @@
 
                 <!-- تواصل معنا -->
                 <div>
-                    <h4 class="font-bold text-gold-light text-base mb-4">  خدمة العملاء </h4>
-                    <ul class="space-y-3 text-sm text-ivory/80">
-                        <li class="flex items-start gap-2.5">
-                            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
-                            <span>الفروع الرئيسية: بورسعيد - حي الشرق، ميدان المنشية، أسفل فندق ريفيرا وأمام موقف السلام (وبجوار حلواني الجمل) </span>
-                          <!--<span> مدينة نصر - 2.تقاطع عباس العقاد، المنطقة السادسة، مدينة نصر، محافظة القاهرة)</span>-->  
-
-                        </li>
-                        <li class="flex items-center gap-2.5">
-                            <i class="fa-solid fa-phone text-gold"></i>
-                            <span dir="ltr">+20 101 195 5242</span>
-                        </li>
-                        <li class="flex items-center gap-2.5">
-                            <i class="fa-solid fa-clock text-gold"></i>
-                            <span>يومياً من 10 صباحاً حتى 1 منتصف الليل</span>
-                        </li>
-                    </ul>
+<!-- العمود 1 (أقصى اليمين): العناوين وخدمة العملاء -->
+    <div class="lg:order-1 text-right">
+        <h4 class="font-bold text-gold-light text-base mb-4">خدمة العملاء</h4>
+        <ul class="space-y-3 text-sm text-ivory/80">
+            <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-location-dot text-gold mt-1 shrink-0"></i>
+                <div>
+                    <span class="block font-bold text-gold-light mb-1">الفروع الرئيسية</span>
+                    <span class="block">بورسعيد - حي الشرق، ميدان المنشية، أسفل فندق ريفيرا وأمام موقف السلام (وبجوار حلواني الجمل)</span>
+                    <span class="block mt-2">مدينة نصر - تقاطع عباس العقاد، المنطقة السادسة، مدينة نصر، محافظة القاهرة</span>
                 </div>
-
+            </li>
+            <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-phone text-gold shrink-0"></i>
+                <span dir="ltr">+20 101 195 5242</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-clock text-gold shrink-0"></i>
+                <span>يومياً من 10 صباحاً حتى 1 منتصف الليل</span>
+            </li>
+        </ul>
+    </div>
                 <!-- النشرة البريدية 
                      <div>
                     <h4 class="font-bold text-gold-light text-base mb-4">اشترك في عروض صهيمان</h4>
@@ -764,36 +770,36 @@
 <!-- زر الواتساب العائم -->
 <a href="https://wa.me/201011955242?text=السلام%20عليكم%20متجر%20تمور%20صهيمان%20(تمور%20آند%20مووور)،%20أرغب%20في%20الاستفسار%20عن%20المنتجات"
    target="_blank" rel="noopener noreferrer"
-   class="whatsapp-pulse fixed bottom-6 left-6 z-40 w-16 h-16 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-6xl shadow-18xl hover:scale-110 transition"
+   class="whatsapp-pulse fixed bottom-6 left-6 z-40 w-16 h-16 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-6xl shadow-21xl hover:scale-110 transition"
    aria-label="تواصل معنا عبر واتساب">
     <i class="fa-brands fa-whatsapp"></i>
 </a>
 
     <!-- نافذة تفاصيل المنتج -->
-    <div id="product-details-modal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm items-center justify-center p-4" onclick="closeProductDetails()">
-        <section class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-ivory rounded-3xl border-2 border-gold shadow-2xl" onclick="event.stopPropagation()">
-            <button onclick="closeProductDetails()" class="absolute top-3 left-3 z-10 w-11 h-11 rounded-full bg-royal-dark text-gold flex items-center justify-center text-xl" aria-label="إغلاق">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="grid grid-cols-1 md:grid-cols-2">
-                <div class="bg-ivory-dark min-h-64">
-                    <img id="detail-product-image" src="" alt="" class="w-full h-64 md:h-full min-h-64 object-cover">
-                </div>
-                <div class="p-6 md:p-8 space-y-4">
-                    <span id="detail-product-category" class="inline-block rounded-full bg-gold/20 text-gold-dark px-3 py-1 text-sm font-bold"></span>
-                    <h2 id="detail-product-name" class="font-amiri text-3xl font-bold text-royal-dark"></h2>
-                    <p id="detail-product-desc" class="text-base text-royal-dark/80 leading-loose"></p>
-                    <div>
-                        <h3 class="font-bold text-royal-dark mb-2">الأوزان والأسعار المتاحة</h3>
-                        <div id="detail-product-weights" class="space-y-2"></div>
-                    </div>
-                    <button id="detail-add-to-cart" class="w-full py-3 rounded-xl gold-metallic-bg text-royal-dark font-extrabold text-base">
-                        <i class="fa-solid fa-cart-plus ml-2"></i> أضف الاختيار للسلة
-                    </button>
-                </div>
+<div id="product-details-modal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm items-center justify-center p-3 sm:p-4" onclick="closeProductDetails()">
+    <section class="relative w-full max-w-3xl max-h-[82vh] sm:max-h-[90vh] overflow-y-auto bg-ivory rounded-3xl border-2 border-gold shadow-2xl" onclick="event.stopPropagation()">
+        <button onclick="closeProductDetails()" class="absolute top-3 left-3 z-10 w-11 h-11 rounded-full bg-royal-dark text-gold flex items-center justify-center text-xl" aria-label="إغلاق">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="grid grid-cols-1 md:grid-cols-2">
+            <div class="bg-ivory-dark flex items-center justify-center p-2 sm:p-0">
+                <img id="detail-product-image" src="" alt="" class="w-full h-60 sm:h-72 md:h-full min-h-56 object-contain sm:object-cover rounded-2xl md:rounded-none">
             </div>
-        </section>
-    </div>
+            <div class="p-4 sm:p-6 md:p-8 space-y-3">
+                <span id="detail-product-category" class="inline-block rounded-full bg-gold/20 text-gold-dark px-3 py-1 text-sm font-bold"></span>
+                <h2 id="detail-product-name" class="font-amiri text-2xl sm:text-3xl font-bold text-royal-dark"></h2>
+                <p id="detail-product-desc" class="text-sm sm:text-base text-royal-dark/80 leading-relaxed"></p>
+                <div>
+                    <h3 class="font-bold text-royal-dark mb-2 text-sm sm:text-base">الأوزان والأسعار المتاحة</h3>
+                    <div id="detail-product-weights" class="space-y-2"></div>
+                </div>
+                <button id="detail-add-to-cart" class="w-full py-3 rounded-xl gold-metallic-bg text-royal-dark font-extrabold text-base">
+                    <i class="fa-solid fa-cart-plus ml-2"></i> أضف الاختيار للسلة
+                </button>
+            </div>
+        </div>
+    </section>
+</div>
 
     <!-- درج سلة المشتريات وإتمام الطلب (Slide-over Cart Drawer) -->
     <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/65 backdrop-blur-xs z-50 hidden transition-opacity"></div>
@@ -803,7 +809,7 @@
         <div class="p-5 bg-royal-dark text-ivory flex items-center justify-between border-b border-gold/40">
             <div class="flex items-center gap-2.5">
                 <i class="fa-solid fa-bag-shopping text-gold text-xl"></i>
-                <h3 class="font-amiri text-2xl font-bold gold-metallic-text">سلة المشتريات</h3>
+                <h3 class="font-amiri text-2xl font-bold gold-metallic-text">سلة المشتريات </h3>
                 <span id="drawer-count" class="text-base gold-metallic-bg text-royal-dark font-extrabold px-2.5 py-0.5 rounded-full">0</span>
             </div>
             <button onclick="toggleCart(false)" class="w-9 h-9 rounded-xl bg-royal-light hover:bg-gold hover:text-royal-dark text-gold flex items-center justify-center transition border border-gold/30">
