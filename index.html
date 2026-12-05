@@ -1,4 +1,9 @@
-<title>  الجديد       </title>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  تمور صهيمان       </title>
     
     <!-- خطوط عربية فاخرة من Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -141,10 +146,80 @@
             .glass-royal-nav .logo-ring-glow { background-color: #0B3B1E !important; }
             .glass-royal-nav .fa-bars { font-size: 1.8rem; }
             .product-card .product-open-hint { font-size: .9rem; }
+
+            /* تكبير أبعاد الستريب العلوي واللوجو والنصوص والسلة على الموبايل */
+            .glass-royal-nav > div:first-child > div:first-child {
+                height: 5.75rem;
+                padding-top: 0.35rem;
+                padding-bottom: 0.35rem;
+            }
+            .glass-royal-nav .logo-ring-glow {
+                width: 4.25rem !important;
+                height: 4.25rem !important;
+            }
+            .glass-royal-nav .font-amiri {
+                font-size: 1.85rem !important;
+                line-height: 1.1 !important;
+            }
+            .glass-royal-nav a span.text-\[11px\] {
+                font-size: 0.85rem !important;
+            }
+            .glass-royal-nav .fa-bars {
+                font-size: 1.95rem !important;
+            }
+            .glass-royal-nav button[aria-label="سلة المشتريات"] {
+                padding: 0.85rem 1rem !important;
+                border-radius: 1.15rem !important;
+            }
+            .glass-royal-nav .fa-bag-shopping {
+                font-size: 1.65rem !important;
+            }
+            #cart-badge {
+                width: 1.85rem !important;
+                height: 1.85rem !important;
+                font-size: 1rem !important;
+                top: -0.45rem !important;
+                left: -0.45rem !important;
+            }
+
+            /* تكبير القائمة المنسدلة لتأخذ عرض الشاشة وتكبير خطوطها */
+            #mobile-menu {
+                width: 100% !important;
+                padding: 1rem 1.25rem 1.5rem !important;
+            }
+            #mobile-menu a {
+                font-size: 1.3rem !important;
+                line-height: 1.5 !important;
+                padding: 0.85rem 1rem !important;
+            }
+
+            /* ضبط مقاسات ومسافات الأعمدة التلاتة في الفوتر على الموبايل */
+            footer .grid-cols-3 > div {
+                min-width: 0;
+            }
+            footer .grid-cols-3 h4 {
+                font-size: 0.9rem !important;
+                margin-bottom: 0.5rem !important;
+            }
+            footer .grid-cols-3 p,
+            footer .grid-cols-3 li,
+            footer .grid-cols-3 span {
+                font-size: 0.72rem !important;
+                line-height: 1.45 !important;
+                word-break: break-word;
+            }
+            footer .grid-cols-3 .font-amiri {
+                font-size: 1.15rem !important;
+            }
+            footer .grid-cols-3 .w-12.h-12 {
+                width: 2.25rem !important;
+                height: 2.25rem !important;
+            }
+            footer .grid-cols-3 .w-10.h-10 {
+                width: 1.85rem !important;
+                height: 1.85rem !important;
+            }
         }
-        .product-card { cursor: pointer; }
-        .product-card button { cursor: pointer; }
-        #product-details-modal { z-index: 80; }
     </style>
     
 </head>
@@ -219,8 +294,11 @@
                     <a href="#products-section" onclick="filterProducts('honey-oils')" class="hover:text-gold-light transition py-2">العسل والزيوت</a>
                     <a href="#products-section" onclick="filterProducts('coffee')" class="hover:text-gold-light transition py-2">القهوة العربية</a>
                     <a href="#products-section" onclick="filterProducts('gulf')" class="hover:text-gold-light transition py-2">المنتجات الخليجية</a>
-                    <a href="#gift-boxes" class="text-gold-light hover:text-white transition py-2 flex items-center gap-1.5 border border-gold/35 px-3 rounded-full bg-royal-light/60">
-                        <i class="fa-solid fa-crown text-gold text-base"></i> بوكسات الهدايا
+
+                        <!--                          <a href="#gift-boxes" class="text-gold-light hover:text-white transition py-2 flex items-center gap-1.5 border border-gold/35 px-3 rounded-full bg-royal-light/60">
+                  <i class="fa-solid fa-crown text-gold text-base"></i>
+                                                 بوكسات الهدايا
+-->
                     </a>
                 </nav>
 
@@ -260,7 +338,8 @@
     <a href="#products-section" onclick="filterProducts('honey-oils'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">العسل والزيوت الطبيعية</a>
     <a href="#products-section" onclick="filterProducts('coffee'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">البن والقهوة العربي</a>
     <a href="#products-section" onclick="filterProducts('gulf'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المنتجات الخليجية</a>
-    <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold text-gold-light bg-gold/15 border border-gold/40 transition">بوكسات الضيافة والهدايا</a>
+    <!--    <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold text-gold-light bg-gold/15 border border-gold/40 transition">بوكسات الضيافة والهدايا</a>
+-->
 </div>
     </header>
 
@@ -478,7 +557,9 @@
     </section>
 
     <!-- قسم العروض وبوكسات الضيافة والهدايا (خلفية خضراء ملكية بإطارات ذهبية) -->
-    <section id="gift-boxes" class="py-16 bg-gradient-to-b from-royal-dark to-royal text-ivory relative overflow-hidden border-y-2 border-gold/40">
+
+<!--
+        <section id="gift-boxes" class="py-16 bg-gradient-to-b from-royal-dark to-royal text-ivory relative overflow-hidden border-y-2 border-gold/40">
         <div class="absolute top-0 left-0 w-72 h-72 bg-gold/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
         <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold/10 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
 
@@ -496,7 +577,7 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- البوكس الأول -->
+                 البوكس الأول 
                 <div class="bg-royal-dark/80 border-2 border-gold/45 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-center hover:border-gold transition shadow-2xl">
                     <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=600&q=80" 
                          alt="بوكس الديوان الملكي"
@@ -524,7 +605,7 @@
                     </div>
                 </div>
 
-                <!-- البوكس الثاني -->
+ البوكس الثاني 
                 <div class="bg-royal-dark/80 border-2 border-gold/45 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-center hover:border-gold transition shadow-2xl">
                     <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80" 
                          alt="بوكس العافية والطبيعة"
@@ -555,6 +636,9 @@
         </div>
     </section>
 
+
+    
+-->
     <!-- قسم لماذا تمور صهيمان؟ -->
     <section class="py-16 bg-ivory">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -672,36 +756,32 @@
     <!-- التذييل (Royal Forest Green Footer بإطار ذهبي) -->
     <footer class="bg-royal-deep text-ivory pt-16 pb-8 border-t-4 border-gold">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-12 border-b border-gold/20">
-                
-                <!-- عن المتجر والشعار -->
-                <div class="space-y-4">
-                    <div class="flex items-center gap-3">
-                    <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-gold logo-ring-glow">
-    <img
-        src="Souhayman.jpg"
-        alt="تمور صهيمان"
-        class="w-full h-full object-cover"
-    >
-</div>
-                    <div>
-                            <span class="font-amiri text-3xl font-bold gold-metallic-text block leading-none">تمور صهيمان</span>
-                            <span class="text-base text-gold-light font-bold">تمور آند مووور</span>
-                        </div>
-                    </div>
-
-                    <p class="text-sm text-ivory/75 leading-relaxed">
-                        وجهتكم الأولى لأفخر أنواع التمور الخليجية، المكسرات الطازجة، العسل الجبلي الأصلي، الزيوت الطبيعية، والبن العربي الفاخر
-                    <div class="flex items-center gap-3 pt-2">
-                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="انستغرام"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="سناب شات"><i class="fa-brands fa-snapchat"></i></a>
-                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="تيك توك"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
-                    </div>
+            <div class="grid grid-cols-3 gap-2.5 sm:gap-6 lg:gap-10 pb-12 border-b border-gold/20 items-start">                
+                <!-- العمود 1 (أقصى اليمين): العناوين وخدمة العملاء -->
+                <div class="order-1 text-right">
+                    <h4 class="font-bold text-gold-light text-base mb-4">خدمة العملاء</h4>
+                    <ul class="space-y-3 text-sm text-ivory/80">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-gold mt-1 shrink-0"></i>
+                            <div>
+                                <span class="block font-bold text-gold-light mb-1">الفروع الرئيسية:</span>
+                                <span class="block">بورسعيد - حي الشرق، ميدان المنشية، أسفل فندق ريفيرا وأمام موقف السلام (وبجوار حلواني الجمل)</span>
+                                <span class="block mt-2">مدينة نصر - تقاطع عباس العقاد، المنطقة السادسة، مدينة نصر، محافظة القاهرة</span>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-gold shrink-0"></i>
+                            <span dir="ltr">+20 101 195 5242</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-clock text-gold shrink-0"></i>
+                            <span>يومياً من 10 صباحاً حتى 1 منتصف الليل</span>
+                        </li>
+                    </ul>
                 </div>
 
-                <!-- روابط سريعة -->
-                <div>
+                <!-- العمود 2 (في المنتصف): أقسام المتجر -->
+                <div class="order-2 text-right sm:text-center">
                     <h4 class="font-bold text-gold-light text-base mb-4">أقسام المتجر</h4>
                     <ul class="space-y-2.5 text-sm text-ivory/80">
                         <li><a href="#products-section" onclick="filterProducts('dates')" class="hover:text-gold-light transition">التمور الملكية الفاخرة</a></li>
@@ -712,47 +792,28 @@
                     </ul>
                 </div>
 
-                <!-- تواصل معنا -->
-                <div>
-<!-- العمود 1 (أقصى اليمين): العناوين وخدمة العملاء -->
-    <div class="lg:order-1 text-right">
-        <h4 class="font-bold text-gold-light text-base mb-4">خدمة العملاء</h4>
-        <ul class="space-y-3 text-sm text-ivory/80">
-            <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-location-dot text-gold mt-1 shrink-0"></i>
-                <div>
-                    <span class="block font-bold text-gold-light mb-1">الفروع الرئيسية</span>
-                    <span class="block">بورسعيد - حي الشرق، ميدان المنشية، أسفل فندق ريفيرا وأمام موقف السلام (وبجوار حلواني الجمل)</span>
-                    <span class="block mt-2">مدينة نصر - تقاطع عباس العقاد، المنطقة السادسة، مدينة نصر، محافظة القاهرة</span>
-                </div>
-            </li>
-            <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-phone text-gold shrink-0"></i>
-                <span dir="ltr">+20 101 195 5242</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-clock text-gold shrink-0"></i>
-                <span>يومياً من 10 صباحاً حتى 1 منتصف الليل</span>
-            </li>
-        </ul>
-    </div>
-                <!-- النشرة البريدية 
-                     <div>
-                    <h4 class="font-bold text-gold-light text-base mb-4">اشترك في عروض صهيمان</h4>
-                    <p class="text-base text-ivory/75 mb-3 leading-relaxed">
-                        احصل على كود خصم 10% على أول طلب وعروض المواسم الحصرية.
-                    </p>
-                    <form onsubmit="subscribeNewsletter(event)" class="space-y-2.5">
-                        <input type="email" required placeholder="أدخل بريدك الإلكتروني" 
-                               class="w-full px-4 py-3 rounded-xl bg-royal-light/70 border border-gold/30 text-sm text-white placeholder:text-ivory/50 focus:outline-none focus:border-gold">
-                        <button type="submit" class="w-full py-3 rounded-xl gold-metallic-bg text-royal-dark font-extrabold text-sm transition shadow">
-                            اشتراك الآن
-                        </button>
-                    </form>
-                </div>
-                -->
-            
+                <!-- العمود 3 (أقصى اليسار): اللوجو و"وجهتكم الأولى" بنصوص محاذية لليمين -->
+                <div class="order-3 space-y-4 text-right flex flex-col items-start">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-gold logo-ring-glow shrink-0">
+                            <img src="Souhayman.jpg" alt="تمور صهيمان" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <span class="font-amiri text-3xl font-bold gold-metallic-text block leading-none">تمور صهيمان</span>
+                            <span class="text-base text-gold-light font-bold">تمور آند مووور</span>
+                        </div>
+                    </div>
 
+                    <p class="text-sm text-ivory/75 leading-relaxed text-right">
+                        وجهتكم الأولى لأفخر أنواع التمور الخليجية، المكسرات الطازجة، العسل الجبلي الأصلي، الزيوت الطبيعية، والبن العربي الفاخر
+                    </p>
+                    <div class="flex items-center gap-3 pt-2 flex-wrap">
+                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="انستغرام"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="سناب شات"><i class="fa-brands fa-snapchat"></i></a>
+                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="تيك توك"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#!" class="w-10 h-10 rounded-full bg-royal-light border border-gold/30 hover:bg-gold hover:text-royal-dark flex items-center justify-center transition" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
             </div>
 
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-base text-ivory/65">
@@ -820,7 +881,7 @@
         <!-- شريط التقدم للشحن المجاني -->
         <div class="bg-ivory-dark px-5 py-3 border-b border-gold/25">
             <div class="flex items-center justify-between text-base font-bold mb-1.5">
-                <span id="shipping-status-text" class="text-royal-dark">أضف منتجات بقيمة 1,000 ج.م للحصول على شحن مجاني!</span>
+                <span id="shipping-status-text" class="text-royal-dark">أضف منتجات بقيمة ١,٠٠٠ ج.م للحصول على شحن مجاني!</span>
                 <span id="shipping-percent" class="text-gold-dark">0%</span>
             </div>
             <div class="w-full h-2 bg-white rounded-full overflow-hidden border border-gold/20">
@@ -899,7 +960,7 @@
         <div id="cart-footer" class="hidden p-5 bg-white border-t border-gold/30 space-y-3">
             <div class="flex items-center justify-between text-sm">
                 <span class="text-royal-dark/75">المجموع الفرعي:</span>
-                <span id="cart-subtotal" class="font-extrabold text-xl text-royal-dark">0 ج.م</span>
+                <span id="cart-subtotal" class="font-extrabold text-xl text-royal-dark">٠ ج.م</span>
             </div>
             <button id="proceed-checkout-btn" onclick="showCheckoutForm()" class="w-full py-3.5 rounded-xl gold-metallic-bg text-royal-dark font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
                 <span>إتمام الطلب</span>
@@ -1101,18 +1162,31 @@
             selectedWeightIndex[p.id] = 0;
         });
 
-        // دالة تنسيق السعر حسب العملة المختارة
+        // تحويل الأرقام إلى أرقام عربية واضحة (للأسعار والأوزان والأحجام)
+        function toArabicDigits(value) {
+            const arabicMap = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+            return String(value).replace(/\d/g, d => arabicMap[Number(d)]);
+        }
+
+        // تنسيق أوزان وأحجام المنتجات (جرامات، كيلو، مل، لتر، عدد حبات) بالأرقام العربية
+        function formatUnitLabel(label) {
+            return toArabicDigits(label);
+        }
+
+        // دالة تنسيق السعر بالعربي حسب العملة المختارة
         function formatPrice(baseEgpPrice) {
             const cfg = currencyConfig[currentCurrency];
             const converted = Math.round(baseEgpPrice * cfg.rate);
-            return `${converted.toLocaleString('ar-EG')} ${cfg.symbol}`;
+            const formattedNum = toArabicDigits(converted.toLocaleString('en-US'));
+            return `${formattedNum} ${cfg.symbol}`;
         }
 
+        
         // تبديل العملة
-       function setCurrency(curr) {
-          currentCurrency = curr;
-           document.getElementById('btn-egp').className = curr === 'EGP'
-              ? 'px-2.5 py-0.5 rounded text-base font-extrabold gold-metallic-bg text-royal-dark transition'
+        function setCurrency(curr) {
+            currentCurrency = curr;
+            document.getElementById('btn-egp').className = curr === 'EGP'
+                ? 'px-2.5 py-0.5 rounded text-base font-extrabold gold-metallic-bg text-royal-dark transition'
                 : 'px-2.5 py-0.5 rounded text-base font-bold bg-royal-light text-ivory hover:text-gold-light transition border border-gold/30';
             document.getElementById('btn-sar').className = curr === 'SAR'
                 ? 'px-2.5 py-0.5 rounded text-base font-extrabold gold-metallic-bg text-royal-dark transition'
@@ -1120,7 +1194,10 @@
 
             // تحديث الشريط العلوي
             const threshold = currencyConfig[curr].freeShippingThreshold;
-            document.getElementById('free-shipping-banner-amount').textContent = `${threshold.toLocaleString('ar-EG')} ${currencyConfig[curr].symbol}`;
+            const bannerEl = document.getElementById('free-shipping-banner-amount');
+            if (bannerEl) {
+                bannerEl.textContent = `${toArabicDigits(threshold.toLocaleString('en-US'))} ${currencyConfig[curr].symbol}`;
+            }
 
             // تحديث أسعار بوكسات الهدايا
             document.querySelectorAll('[data-base-price]').forEach(el => {
@@ -1161,7 +1238,7 @@
                                     ? 'bg-royal text-gold-light border-royal'
                                     : 'bg-ivory text-royal-dark border-gold/30 hover:border-gold'
                             }">
-                        ${w.label}
+                        ${formatUnitLabel(w.label)}
                     </button>
                 `).join('');
 
@@ -1227,7 +1304,7 @@
             document.getElementById('detail-product-weights').innerHTML = product.weights.map((w, i) =>
                 `<button onclick="selectedWeightIndex[${product.id}]=${i};addToCart(${product.id});closeProductDetails();"
                     class="w-full flex items-center justify-between gap-3 p-3 rounded-xl border border-gold/40 bg-white hover:bg-gold/10 text-right">
-                    <span class="font-bold text-royal-dark">${w.label}</span>
+                    <span class="font-bold text-royal-dark">${formatUnitLabel(w.label)}</span>
                     <span class="font-extrabold text-gold-dark">${formatPrice(w.price)}</span>
                     <span class="text-sm text-royal-dark/70">اختيار وإضافة</span>
                 </button>`
@@ -1314,6 +1391,7 @@
 
             const wIdx = selectedWeightIndex[productId] || 0;
             const weightObj = product.weights[wIdx];
+            const formattedWeight = formatUnitLabel(weightObj.label);
             const cartItemId = `${product.id}-${weightObj.label}`;
 
             const existing = cart.find(item => item.cartItemId === cartItemId);
@@ -1323,7 +1401,7 @@
                 cart.push({
                     cartItemId,
                     name: product.name,
-                    weight: weightObj.label,
+                    weight: formattedWeight,
                     basePrice: weightObj.price,
                     image: product.image,
                     qty: 1
@@ -1331,7 +1409,7 @@
             }
 
             updateCartUI();
-            showToast(`تمت إضافة "${product.name}" (${weightObj.label}) للسلة`);
+            showToast(`تمت إضافة "${product.name}" (${formattedWeight}) للسلة`);
         }
 
         // إضافة سريعة من الهيرو
@@ -1404,7 +1482,7 @@
                         <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 border border-gold/20">
                         <div class="flex-1 min-w-0">
                             <h5 class="font-bold text-sm text-royal-dark truncate">${item.name}</h5>
-                            <span class="text-base text-royal-dark/60 block">${item.weight}</span>
+                            <span class="text-base text-royal-dark/60 block">${formatUnitLabel(item.weight)}</span>
                             <span class="text-sm font-extrabold text-gold-dark mt-0.5 block">${formatPrice(item.basePrice * item.qty)}</span>
                         </div>
                         <div class="flex items-center gap-1.5 bg-ivory rounded-xl p-1 border border-gold/30">
@@ -1434,7 +1512,7 @@
                 statusText.innerHTML = `<span class="text-emerald-700"><i class="fa-solid fa-circle-check"></i> مبروك! حصلت على شحن مجاني لطلبك</span>`;
             } else {
                 const remaining = Math.ceil(threshold - currentConvertedTotal);
-                statusText.textContent = `أضف منتجات بقيمة ${remaining.toLocaleString('ar-EG')} ${cfg.symbol} للحصول على شحن مجاني!`;
+                statusText.textContent = `أضف منتجات بقيمة ${toArabicDigits(remaining.toLocaleString('en-US'))} ${cfg.symbol} للحصول على شحن مجاني!`;
             }
         }
 
@@ -1479,7 +1557,7 @@
             document.getElementById('order-number').textContent = orderId;
 
             // تجهيز رسالة واتساب مفصلة بالطلب
-            const itemsSummary = cart.map(i => `• ${i.name} (${i.weight}) × ${i.qty} = ${formatPrice(i.basePrice * i.qty)}`).join('%0A');
+            const itemsSummary = cart.map(i => `• ${i.name} (${formatUnitLabel(i.weight)}) × ${i.qty} = ${formatPrice(i.basePrice * i.qty)}`).join('%0A');
             const waText = `*طلب جديد من متجر تمور صهيمان (تمور آند مووور)* ${orderId}%0A` +
                            `*العميل:* ${name}%0A` +
                            `*الهاتف:* ${phone}%0A` +
@@ -1537,8 +1615,22 @@
             if (event.key === 'Escape') closeProductDetails();
         });
 
+        // تحويل أرقام الجرامات واللترات في النصوص الثابتة دون المساس بأرقام الهاتف أو العناوين
+        function localizeStaticUnits() {
+            const unitPattern = /(\d+(?:[.,]\d+)?)\s*(جم|جرام|كجم|كيلو|مل|ملي|لتر)/gi;
+            document.querySelectorAll('p, span, h1, h2, h3, h4, button, label').forEach(el => {
+                if (el.closest('footer') || el.hasAttribute('dir')) return;
+                el.childNodes.forEach(node => {
+                    if (node.nodeType === Node.TEXT_NODE && unitPattern.test(node.textContent)) {
+                        node.textContent = node.textContent.replace(unitPattern, (_, num, unit) => `${toArabicDigits(num)} ${unit}`);
+                    }
+                });
+            });
+        }
+
         // تشغيل العرض الأولي عند تحميل الصفحة
         window.addEventListener('DOMContentLoaded', () => {
+            localizeStaticUnits();
             renderProducts();
             updateCartUI();
             document.getElementById('cust-payment').addEventListener('change', updatePaymentGuidance);
