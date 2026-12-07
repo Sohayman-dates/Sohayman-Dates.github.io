@@ -318,9 +318,9 @@
                 <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-ivory">
                     <a href="#products-section" onclick="filterProducts('dates')" class="hover:text-gold-light transition py-2">التمور الفاخرة</a>
                     <a href="#products-section" onclick="filterProducts('nuts')" class="hover:text-gold-light transition py-2">المكسرات</a>
-                    <a href="#products-section" onclick="filterProducts('honey-oils')" class="hover:text-gold-light transition py-2">العسل والزيوت</a>
+                    <a href="#products-section" onclick="filterProducts('honey')" class="hover:text-gold-light transition py-2">العسل والزيوت</a>
                     <a href="#products-section" onclick="filterProducts('coffee')" class="hover:text-gold-light transition py-2">القهوة العربية</a>
-                    <a href="#products-section" onclick="filterProducts('gulf')" class="hover:text-gold-light transition py-2">المنتجات الخليجية</a>
+                    <a href="#products-section" onclick="filterProducts('halawa')" class="hover:text-gold-light transition py-2">المنتجات الخليجية</a>
 
                         <!--                          <a href="#gift-boxes" class="text-gold-light hover:text-white transition py-2 flex items-center gap-1.5 border border-gold/35 px-3 rounded-full bg-royal-light/60">
                   <i class="fa-solid fa-crown text-gold text-base"></i>
@@ -362,9 +362,9 @@
     <a href="#products-section" onclick="filterProducts('all'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">جميع المنتجات</a>
     <a href="#products-section" onclick="filterProducts('dates'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">التمور الفاخرة</a>
     <a href="#products-section" onclick="filterProducts('nuts'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المكسرات المحمصة</a>
-    <a href="#products-section" onclick="filterProducts('honey-oils'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">العسل والزيوت الطبيعية</a>
+    <a href="#products-section" onclick="filterProducts('honey'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">العسل والزيوت الطبيعية</a>
     <a href="#products-section" onclick="filterProducts('coffee'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">البن والقهوة العربي</a>
-    <a href="#products-section" onclick="filterProducts('gulf'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المنتجات الخليجية</a>
+    <a href="#products-section" onclick="filterProducts('halawa'); toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold hover:bg-royal-light transition">المنتجات الخليجية</a>
     <!--    <a href="#gift-boxes" onclick="toggleMobileMenu()" class="block w-full py-3 px-4 rounded-2xl font-extrabold text-gold-light bg-gold/15 border border-gold/40 transition">بوكسات الضيافة والهدايا</a>
 -->
 </div>
@@ -493,7 +493,7 @@
                     <p class="text-[11px] opacity-75 mt-0.5">فستق، كاجو، لوز، مشكل</p>
                 </button>
 
-                <button onclick="filterProducts('honey-oils'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
+                <button onclick="filterProducts('honey'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
                     <div class="w-12 h-12 mx-auto mb-2.5 rounded-full bg-royal/10 text-royal group-hover:bg-gold group-hover:text-royal-dark flex items-center justify-center text-2xl transition">
                         <i class="fa-solid fa-jar"></i>
                     </div>
@@ -501,7 +501,7 @@
                     <p class="text-[11px] opacity-75 mt-0.5">سدر جبلي وزهور طبيعي</p>
                 </button>
 
-                <button onclick="filterProducts('honey-oils'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
+                <button onclick="filterProducts('honey'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
                     <div class="w-12 h-12 mx-auto mb-2.5 rounded-full bg-royal/10 text-royal group-hover:bg-gold group-hover:text-royal-dark flex items-center justify-center text-2xl transition">
                         <i class="fa-solid fa-droplet"></i>
                     </div>
@@ -517,7 +517,7 @@
                     <p class="text-[11px] opacity-75 mt-0.5">قهوة عربية وهيل ويمني</p>
                 </button>
 
-                <button onclick="filterProducts('gulf'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
+                <button onclick="filterProducts('halawa'); scrollToProducts()" class="bg-white hover:bg-royal hover:text-white p-4 rounded-2xl border border-gold/30 shadow-sm transition group text-center">
                     <div class="w-12 h-12 mx-auto mb-2.5 rounded-full bg-royal/10 text-royal group-hover:bg-gold group-hover:text-royal-dark flex items-center justify-center text-2xl transition">
                         <i class="fa-solid fa-cookie-bite"></i>
                     </div>
@@ -547,24 +547,15 @@
 
             <!-- أزرار تصفية الأقسام (Filter Tabs) -->
             <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10" id="category-tabs">
-                <button data-cat="all" onclick="filterProducts('all')" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-royal text-gold-light border border-gold">
-                    الكل
-                </button>
-                <button data-cat="dates" onclick="filterProducts('dates')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">
-                    تمور فاخرة
-                </button>
-                <button data-cat="nuts" onclick="filterProducts('nuts')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">
-                    مكسرات محمصة
-                </button>
-                <button data-cat="honey-oils" onclick="filterProducts('honey-oils')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">
-                    عسل نحل وزيوت
-                </button>
-                <button data-cat="coffee" onclick="filterProducts('coffee')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">
-                    بن وقهوة عربي
-                </button>
-                <button data-cat="gulf" onclick="filterProducts('gulf')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">
-                    منتجات خليجية
-                </button>
+                <button data-cat="all" onclick="filterProducts('all')" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-royal text-gold-light border border-gold">كل المنتجات</button>
+                <button data-cat="dates" onclick="filterProducts('dates')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">التمور</button>
+                <button data-cat="nuts" onclick="filterProducts('nuts')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">مكسرات وتسالي</button>
+                <button data-cat="coffee" onclick="filterProducts('coffee')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">البن والقهوة</button>
+                <button data-cat="honey" onclick="filterProducts('honey')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">العسل والطحينة</button>
+                <button data-cat="halawa" onclick="filterProducts('halawa')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">حلاوة وش الحلة</button>
+                <button data-cat="oils" onclick="filterProducts('oils')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">زيوت طبيعية</button>
+                <button data-cat="soap" onclick="filterProducts('soap')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">صابون طبيعي</button>
+                <button data-cat="misc" onclick="filterProducts('misc')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition shadow-sm bg-white text-royal-dark hover:bg-gold/15 border border-gold/30">منوعات</button>
             </div>
 
             <!-- شبكة عرض المنتجات -->
@@ -720,59 +711,65 @@
         </div>
     </section>
 
-    <!-- قسم آراء العملاء -->
-    <section class="py-16 bg-ivory-dark border-t border-gold/20">
+    <!-- قسم تقييمات العملاء -->
+    <section id="customer-reviews" class="py-16 bg-ivory-dark border-t border-gold/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-xl mx-auto mb-12">
-                <span class="text-gold-dark font-bold text-base">تجارب عملائنا</span>
-                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-royal-dark mt-1">ماذا يقول ضيوف تمور صهيمان؟</h2>
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-gold-dark font-bold text-base">آراء وتجارب العملاء</span>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-royal-dark mt-1">قيّم تجربتك مع تمور صهيمان</h2>
+                <p class="text-sm text-royal-dark/70 mt-3">يسعدنا معرفة رأيك. جميع التقييمات تُراجع أولاً قبل ظهورها للزوار.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-3xl border border-gold/30 shadow-sm space-y-4">
-                    <div class="flex items-center gap-1 text-gold text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-sm text-royal-dark/85 leading-relaxed">
-                        "ما شاء الله تبارك الله، التمر السكري الملكي يذوب في الفم، والقهوة العربية بالهيل والزعفران ريحتها تعبي البيت. تغليف يبيض الوجه قدام الضيوف."
-                    </p>
-                    <div class="flex items-center gap-3 pt-2 border-t border-ivory-dark">
-                        <div class="w-10 h-10 rounded-full bg-royal text-gold border border-gold/40 font-bold flex items-center justify-center">م</div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-start">
+                <div class="lg:col-span-2 bg-white p-6 rounded-3xl border border-gold/30 shadow-sm">
+                    <h3 class="font-bold text-lg text-royal-dark mb-2">أرسل تقييمك</h3>
+                    <form id="customer-review-form" class="space-y-3" onsubmit="submitCustomerReview(event)">
                         <div>
-                            <h4 class="font-bold text-sm text-royal-dark">أ. محمد العتيبي</h4>
-                            <span class="text-base text-royal-dark/60">عميل موثق</span>
+                            <label for="review-name" class="block text-sm font-bold text-royal-dark mb-1">اسمك</label>
+                            <input id="review-name" type="text" maxlength="60" required placeholder="اكتب اسمك"
+                                class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/35 text-sm focus:outline-none focus:border-gold">
                         </div>
-                    </div>
+                        <div>
+                            <label for="review-rating" class="block text-sm font-bold text-royal-dark mb-1">تقييمك</label>
+                            <select id="review-rating" required
+                                class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/35 text-sm focus:outline-none focus:border-gold">
+                                <option value="5">★★★★★ - ممتاز</option>
+                                <option value="4">★★★★☆ - جيد جداً</option>
+                                <option value="3">★★★☆☆ - جيد</option>
+                                <option value="2">★★☆☆☆ - مقبول</option>
+                                <option value="1">★☆☆☆☆ - يحتاج إلى تحسين</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="review-comment" class="block text-sm font-bold text-royal-dark mb-1">اكتب تجربتك</label>
+                            <textarea id="review-comment" rows="4" minlength="8" maxlength="1000" required
+                                placeholder="شاركنا رأيك في المنتجات أو جودة الخدمة..."
+                                class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/35 text-sm focus:outline-none focus:border-gold"></textarea>
+                        </div>
+                        <button id="review-submit-btn" type="submit"
+                            class="w-full py-3 rounded-xl gold-metallic-bg text-royal-dark font-extrabold text-sm shadow-md">
+                            إرسال التقييم للمراجعة
+                        </button>
+                        <p id="review-form-status" class="text-xs text-royal-dark/70" role="status" aria-live="polite">
+                            لن يظهر تقييمك للعامة إلا بعد مراجعته والموافقة عليه.
+                        </p>
+                    </form>
                 </div>
 
-                <div class="bg-white p-6 rounded-3xl border border-gold/30 shadow-sm space-y-4">
-                    <div class="flex items-center gap-1 text-gold text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-sm text-royal-dark/85 leading-relaxed">
-                        "طلبت عسل السدر الجبلي وزيت السمسم البلدي، الجودة فوق الممتازة وواضح إنه طبيعي 100% ومش مغشوش. سرعة التوصيل رائعة والتعامل راقي جداً."
-                    </p>
-                    <div class="flex items-center gap-3 pt-2 border-t border-ivory-dark">
-                        <div class="w-10 h-10 rounded-full bg-royal text-gold border border-gold/40 font-bold flex items-center justify-center">س</div>
+                <div class="lg:col-span-3 space-y-4">
+                    <div class="bg-white p-5 rounded-3xl border border-gold/30 shadow-sm flex flex-wrap items-center justify-between gap-3">
                         <div>
-                            <h4 class="font-bold text-sm text-royal-dark">د. سارة المنصور</h4>
-                            <span class="text-base text-royal-dark/60">عميلة موثقة</span>
+                            <h3 class="font-bold text-lg text-royal-dark">تقييمات العملاء المنشورة</h3>
+                            <p class="text-xs text-royal-dark/65 mt-1">نعرض هنا التقييمات التي تمت الموافقة عليها فقط.</p>
+                        </div>
+                        <div class="text-left">
+                            <div class="flex items-center gap-1 text-gold text-xl justify-end" id="reviews-average-stars" aria-label="متوسط التقييم">☆☆☆☆☆</div>
+                            <div class="text-sm font-bold text-royal-dark" id="reviews-summary">لا توجد تقييمات منشورة بعد</div>
                         </div>
                     </div>
-                </div>
-
-                <div class="bg-white p-6 rounded-3xl border border-gold/30 shadow-sm space-y-4">
-                    <div class="flex items-center gap-1 text-gold text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-sm text-royal-dark/85 leading-relaxed">
-                        "المكسرات محمصة طازجة ومقرمشة بشكل رهيب، والكليجا القصيمية طعمها أصلي كأنها جاية من القصيم اليوم. أكيد مش آخر تعامل مع تمور صهيمان."
-                    </p>
-                    <div class="flex items-center gap-3 pt-2 border-t border-ivory-dark">
-                        <div class="w-10 h-10 rounded-full bg-royal text-gold border border-gold/40 font-bold flex items-center justify-center">أ</div>
-                        <div>
-                            <h4 class="font-bold text-sm text-royal-dark">م. أحمد الشريف</h4>
-                            <span class="text-base text-royal-dark/60">عميل موثق</span>
+                    <div id="approved-reviews-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="md:col-span-2 bg-white p-6 rounded-3xl border border-gold/25 text-center text-sm text-royal-dark/65">
+                            جارٍ تحميل التقييمات المنشورة...
                         </div>
                     </div>
                 </div>
@@ -813,9 +810,9 @@
                     <ul class="space-y-2.5 text-sm text-ivory/80">
                         <li><a href="#products-section" onclick="filterProducts('dates')" class="hover:text-gold-light transition">التمور الملكية الفاخرة</a></li>
                         <li><a href="#products-section" onclick="filterProducts('nuts')" class="hover:text-gold-light transition">المكسرات المحمصة</a></li>
-                        <li><a href="#products-section" onclick="filterProducts('honey-oils')" class="hover:text-gold-light transition">عسل السدر والزيوت الطبيعية</a></li>
+                        <li><a href="#products-section" onclick="filterProducts('honey')" class="hover:text-gold-light transition">عسل السدر والزيوت الطبيعية</a></li>
                         <li><a href="#products-section" onclick="filterProducts('coffee')" class="hover:text-gold-light transition">البن والقهوة العربية</a></li>
-                        <li><a href="#products-section" onclick="filterProducts('gulf')" class="hover:text-gold-light transition">الشعبيات والمنتجات الخليجية</a></li>
+                        <li><a href="#products-section" onclick="filterProducts('halawa')" class="hover:text-gold-light transition">الشعبيات والمنتجات الخليجية</a></li>
                     </ul>
                 </div>
 
@@ -870,8 +867,12 @@
             <i class="fa-solid fa-xmark"></i>
         </button>
         <div class="grid grid-cols-1 md:grid-cols-2">
-            <div class="bg-ivory-dark flex items-center justify-center p-2 sm:p-0">
-                <img id="detail-product-image" src="" alt="" class="w-full h-60 sm:h-72 md:h-full min-h-56 object-contain sm:object-cover rounded-2xl md:rounded-none">
+            <div class="bg-gradient-to-br from-[#f7f2e7] to-[#e9dfc9] flex items-center justify-center p-2 sm:p-0 min-h-56">
+                <img id="detail-product-image" src="" alt="" class="hidden w-full h-60 sm:h-72 md:h-full min-h-56 object-contain sm:object-cover rounded-2xl md:rounded-none">
+                <div id="detail-product-placeholder" class="flex flex-col items-center justify-center gap-3 text-center p-8">
+                    <span id="detail-product-icon" class="text-7xl" aria-hidden="true">🛍️</span>
+                    <span class="text-sm font-bold text-royal-dark/65">الصورة الأصلية للمنتج غير متاحة حالياً</span>
+                </div>
             </div>
             <div class="p-4 sm:p-6 md:p-8 space-y-3">
                 <span id="detail-product-category" class="inline-block rounded-full bg-gold/20 text-gold-dark px-3 py-1 text-sm font-bold"></span>
@@ -946,8 +947,25 @@
                     <input type="tel" id="cust-phone" required placeholder="01xxxxxxxxx" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/35 text-sm focus:outline-none focus:border-gold">
                 </div>
                 <div>
+                    <label for="cust-shipping-region" class="block text-base font-bold mb-1">منطقة التوصيل *</label>
+                    <select id="cust-shipping-region" required onchange="updateCheckoutTotals()"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/35 text-sm focus:outline-none focus:border-gold">
+                        <option value="">اختر منطقة التوصيل</option>
+                        <option value="greater-cairo">القاهرة الكبرى والإسكندرية — 100 ج.م</option>
+                        <option value="delta">وجه بحري — 120 ج.م</option>
+                        <option value="upper-egypt">وجه قبلي — 150 ج.م</option>
+                    </select>
+                    <p class="text-xs text-royal-dark/60 mt-1">اختر المنطقة، واكتب المحافظة والمدينة بالتفصيل في خانة العنوان.</p>
+                </div>
+                <div>
                     <label class="block text-base font-bold mb-1">العنوان بالتفصيل *</label>
                     <textarea id="cust-address" required rows="2" placeholder="المحافظة / المدينة، الحي، الشارع، رقم العقار" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/35 text-sm focus:outline-none focus:border-gold"></textarea>
+                </div>
+                <div class="bg-ivory-dark rounded-xl border border-gold/25 p-3 space-y-2 text-sm">
+                    <div class="flex justify-between gap-3"><span>المجموع الفرعي</span><strong id="checkout-subtotal">٠ ج.م</strong></div>
+                    <div class="flex justify-between gap-3"><span>تكلفة الشحن</span><strong id="checkout-shipping">اختر منطقة التوصيل</strong></div>
+                    <div class="flex justify-between gap-3 border-t border-gold/25 pt-2 text-base"><span class="font-extrabold">الإجمالي شامل الشحن</span><strong id="checkout-total" class="text-gold-dark">—</strong></div>
+                    <p id="minimum-order-note" class="text-xs text-royal-dark/70">الحد الأدنى للطلب ١٬٠٠٠ ج.م قبل إضافة الشحن.</p>
                 </div>
                 <div>
                     <label class="block text-base font-bold mb-1">طريقة الدفع</label>
@@ -1005,177 +1023,2326 @@
         </div>
     </div>
 
+    <!-- Supabase client for shared customer reviews -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
     <!-- كود JavaScript التفاعلي للمتجر -->
     <script>
         // إعدادات العملة (الافتراضي: الجنيه المصري EGP، ويمكن التبديل للريال السعودي SAR)
         let currentCurrency = 'EGP';
         const currencyConfig = {
             EGP: { symbol: 'ج.م', rate: 1, freeShippingThreshold: 1000 },
-            SAR: { symbol: 'ر.س', rate: 0.08, freeShippingThreshold: 100 }
+            SAR: { symbol: 'ر.س', rate: 0.08, freeShippingThreshold: 80 }
         };
 
-        // قاعدة بيانات منتجات متجر تمور صهيمان (12 منتجاً متنوعاً وغنياً)
+        // إعدادات Supabase: ضعي هنا Project URL و anon/publishable key بعد إنشاء المشروع.
+        // لا تضعي Service Role Key داخل ملف الموقع مطلقاً.
+        const SUPABASE_URL = 'https://attblyqhyuhatwcbtexf.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF0dGJseXFoeXVoYXR3Y2J0ZXhmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2MzY2MTYsImV4cCI6MjExMjIxMjYxNn0.xQOhhOKh0HQgehxGzyTi52OLUFIAT9vt-KWARmewoKA';
+        let reviewsClient = null;
+
+        // مصروفات الشحن حسب المنطقة (بالجنيه المصري).
+        const shippingRates = {
+            'greater-cairo': 100,
+            'delta': 120,
+            'upper-egypt': 150
+        };
+        const MINIMUM_ORDER_EGP = 1000;
+
+        function getShippingCost() {
+            const region = document.getElementById('cust-shipping-region')?.value || '';
+            return Object.prototype.hasOwnProperty.call(shippingRates, region) ? shippingRates[region] : null;
+        }
+
+        function updateCheckoutTotals() {
+            const subtotal = cart.reduce((sum, item) => sum + (item.basePrice * item.qty), 0);
+            const shipping = getShippingCost();
+            const subtotalEl = document.getElementById('checkout-subtotal');
+            const shippingEl = document.getElementById('checkout-shipping');
+            const totalEl = document.getElementById('checkout-total');
+            if (!subtotalEl || !shippingEl || !totalEl) return;
+
+            subtotalEl.textContent = formatPrice(subtotal);
+            shippingEl.textContent = shipping === null ? 'اختر منطقة التوصيل' : formatPrice(shipping);
+            totalEl.textContent = shipping === null ? '—' : formatPrice(subtotal + shipping);
+
+            const note = document.getElementById('minimum-order-note');
+            if (note) {
+                note.textContent = subtotal < MINIMUM_ORDER_EGP
+                    ? `الحد الأدنى للطلب ${toArabicDigits(MINIMUM_ORDER_EGP.toLocaleString('en-US'))} ج.م قبل الشحن. متبقي ${toArabicDigits((MINIMUM_ORDER_EGP - subtotal).toLocaleString('en-US'))} ج.م لإتمام الطلب.`
+                    : `تم استيفاء الحد الأدنى للطلب (${toArabicDigits(MINIMUM_ORDER_EGP.toLocaleString('en-US'))} ج.م).`;
+            }
+        }
+
+        function initializeReviews() {
+            const configured = window.supabase &&
+                SUPABASE_URL.startsWith('https://') &&
+                !SUPABASE_URL.includes('PASTE_') &&
+                SUPABASE_ANON_KEY &&
+                !SUPABASE_ANON_KEY.includes('PASTE_');
+
+            if (!configured) {
+                const list = document.getElementById('approved-reviews-list');
+                if (list) list.innerHTML = '<div class="md:col-span-2 bg-white p-6 rounded-3xl border border-gold/25 text-center text-sm text-royal-dark/65">سيتم تفعيل عرض التقييمات بعد ربط قاعدة بيانات المتجر.</div>';
+                return;
+            }
+
+            reviewsClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+            loadApprovedReviews();
+        }
+
+        async function loadApprovedReviews() {
+            const list = document.getElementById('approved-reviews-list');
+            const summary = document.getElementById('reviews-summary');
+            const starsSummary = document.getElementById('reviews-average-stars');
+            if (!reviewsClient || !list) return;
+
+            list.innerHTML = '<div class="md:col-span-2 text-center text-sm text-royal-dark/60 p-5">جارٍ تحميل التقييمات...</div>';
+            const { data, error } = await reviewsClient
+                .from('reviews')
+                .select('customer_name, rating, comment, created_at')
+                .eq('status', 'approved')
+                .order('created_at', { ascending: false });
+
+            if (error) {
+                list.innerHTML = '<div class="md:col-span-2 bg-white p-5 rounded-2xl text-center text-sm text-red-700">تعذر تحميل التقييمات حالياً. يرجى المحاولة لاحقاً.</div>';
+                return;
+            }
+
+            const reviews = data || [];
+            if (!reviews.length) {
+                list.innerHTML = '<div class="md:col-span-2 bg-white p-6 rounded-3xl border border-gold/25 text-center text-sm text-royal-dark/65">لا توجد تقييمات منشورة حتى الآن. كن أول من يشارك تجربته معنا.</div>';
+                summary.textContent = 'لا توجد تقييمات منشورة بعد';
+                starsSummary.textContent = '☆☆☆☆☆';
+                return;
+            }
+
+            const average = reviews.reduce((sum, review) => sum + Number(review.rating || 0), 0) / reviews.length;
+            summary.textContent = `${average.toFixed(1)} من 5 · ${reviews.length} تقييم`;
+            starsSummary.textContent = '★'.repeat(Math.round(average)) + '☆'.repeat(5 - Math.round(average));
+
+            list.replaceChildren();
+            reviews.forEach(review => {
+                const card = document.createElement('article');
+                card.className = 'bg-white p-5 rounded-3xl border border-gold/30 shadow-sm space-y-3';
+                const stars = document.createElement('div');
+                stars.className = 'text-gold text-lg';
+                stars.textContent = '★'.repeat(Number(review.rating)) + '☆'.repeat(5 - Number(review.rating));
+                const comment = document.createElement('p');
+                comment.className = 'text-sm text-royal-dark/85 leading-relaxed whitespace-pre-wrap';
+                comment.textContent = review.comment;
+                const name = document.createElement('h4');
+                name.className = 'font-bold text-sm text-royal-dark';
+                name.textContent = review.customer_name;
+                const label = document.createElement('span');
+                label.className = 'text-xs text-royal-dark/55';
+                label.textContent = 'تقييم تمت مراجعته';
+                const footer = document.createElement('div');
+                footer.className = 'pt-2 border-t border-ivory-dark';
+                footer.append(name, label);
+                card.append(stars, comment, footer);
+                list.append(card);
+            });
+        }
+
+        async function submitCustomerReview(event) {
+            event.preventDefault();
+            const status = document.getElementById('review-form-status');
+            const button = document.getElementById('review-submit-btn');
+            if (!reviewsClient) {
+                status.textContent = 'لم يتم ربط قاعدة البيانات بعد. سيتم تفعيل إرسال التقييمات بعد إعداد Supabase.';
+                return;
+            }
+
+            const customerName = document.getElementById('review-name').value.trim();
+            const rating = Number(document.getElementById('review-rating').value);
+            const comment = document.getElementById('review-comment').value.trim();
+
+            if (!customerName || !Number.isInteger(rating) || rating < 1 || rating > 5 || comment.length < 8) {
+                status.textContent = 'يرجى إدخال الاسم وتحديد التقييم وكتابة تعليق لا يقل عن 8 أحرف.';
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = 'جارٍ إرسال تقييمك...';
+            status.textContent = '';
+            const { error } = await reviewsClient.from('reviews').insert([{
+                customer_name: customerName,
+                rating,
+                comment
+                // status is set to "pending" by the database default.
+            }]);
+
+            button.disabled = false;
+            button.textContent = 'إرسال التقييم للمراجعة';
+
+            if (error) {
+                status.textContent = 'لم نتمكن من إرسال التقييم الآن. يرجى المحاولة مرة أخرى.';
+                return;
+            }
+
+            document.getElementById('customer-review-form').reset();
+            status.textContent = 'شكراً لك! وصل تقييمك وسيظهر بعد مراجعته والموافقة عليه.';
+        }
+
+
+        // صور توضيحية مرتبطة بنوع المنتج، وليست صور العبوات أو العلامات التجارية الأصلية.
+        const categoryProductImages = {
+            dates: 'https://storage.googleapis.com/pluckk/uploads/38218-amber.png',
+            nuts: 'https://www.nutsfactory.com/cdn/shop/files/DryRoastedSaltedNutsMix.png?v=1780574805&width=500',
+            coffee: 'https://algahwaalarabiya.ae/cdn/shop/files/Artboard5copy3-100_7fa553f8-31a7-4301-b8ce-5a0e91a9b2db.jpg?v=1757511946',
+            honey: 'https://www.vasos-shop.es/media/image/69/99/49/1012937-900-honigglas-to82-basic-g-c.jpg',
+            halawa: 'https://bereketnatural.com/cdn/shop/files/2E264DF2-E302-4638-B0D2-3812FBF29074.jpg?v=1706529881',
+            oils: 'https://greenharmony.com.ec/cdn/shop/collections/greenharmony-1512-4x5.jpg?v=1624850109',
+            soap: 'https://artesanalsoapec.com/assets/img/optimized/story-artesanal-soap.webp',
+            misc: 'https://d3s8tbcesxr4jm.cloudfront.net/recipe-images/ic-1/sweet-and-salty-dark-chocolate-trail-mix.jpg'
+        };
+        function getProductCategoryIcon(product) {
+            const icons = { dates: '🌴', nuts: '🥜', coffee: '☕', honey: '🍯', halawa: '🍬', oils: '🫒', soap: '🧼', misc: '🍫' };
+            return icons[product.category] || '🛍️';
+        }
+        function getProductImage(product) {
+            const name = (product.name || '').toLowerCase();
+            if (product.category === 'honey' && /طحين|طحينة/.test(name)) return categoryProductImages.halawa;
+            return categoryProductImages[product.category] || '';
+        }
+
+        // كتالوج المنتجات المنقول من الموقع المصدر: 142 منتجاً في 8 أقسام.
         const products = [
             {
-                id: 1,
-                name: 'تمر سكري ملكي مفتل',
-                category: 'dates',
-                categoryName: 'تمور فاخرة',
-                badge: 'الأكثر مبيعاً',
-                desc: 'حبات ذهبية فاخرة بقوام هش ومذاق الكراميل الطبيعي من مزارع القصيم.',
-                image: 'https://images.unsplash.com/photo-1606913084603-3e7702b01627?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 جم', price: 160 },
-                    { label: '1 كيلو', price: 300 },
-                    { label: '3 كيلو (كرتون)', price: 840 }
-                ]
+                        "id": 1,
+                        "name": "عجوة المدينة",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 1440
+                                    }
+                        ]
             },
             {
-                id: 2,
-                name: 'تمر مجدول جامبو ملكي',
-                category: 'dates',
-                categoryName: 'تمور فاخرة',
-                badge: 'حجم جامبو',
-                desc: 'تمور مجدول كبيرة الحجم، طرية وغنية بالألياف، مثالية للضيافة الراقية.',
-                image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 جم', price: 210 },
-                    { label: '1 كيلو', price: 390 }
-                ]
+                        "id": 2,
+                        "name": "مفتل القصيم",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 650
+                                    }
+                        ]
             },
             {
-                id: 3,
-                name: 'تمر عجوة المدينة المنورة',
-                category: 'dates',
-                categoryName: 'تمور فاخرة',
-                badge: 'مباركة وأصلية',
-                desc: 'عجوة العالية الأصلية بلونها الداكن وقوامها المتماسك وقيمتها الغذائية العالية.',
-                image: 'https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 جم', price: 240 },
-                    { label: '1 كيلو', price: 450 }
-                ]
+                        "id": 3,
+                        "name": "رطب سكري القصيم ملكي",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 600
+                                    }
+                        ]
             },
             {
-                id: 4,
-                name: 'مكسرات ملكية مشكلة محمصة',
-                category: 'nuts',
-                categoryName: 'مكسرات محمصة',
-                badge: 'تحميص طازج',
-                desc: 'توليفة فاخرة من الكاجو الجامبو، اللوز الأمريكي، الفستق الحلبي والبندق بالملح البحري.',
-                image: 'https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '250 جم', price: 185 },
-                    { label: '500 جم', price: 350 },
-                    { label: '1 كيلو', price: 680 }
-                ]
+                        "id": 4,
+                        "name": "رطب سكري القصيم",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 500
+                                    }
+                        ]
             },
             {
-                id: 5,
-                name: 'فستق حلبي فاخر محمص',
-                category: 'nuts',
-                categoryName: 'مكسرات محمصة',
-                badge: 'نخب أول',
-                desc: 'فستق حلبي مفتح طبيعياً محمص بعناية ليمنحك قرمشة لا تقاوم ونكهة أصيلة.',
-                image: 'https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '250 جم', price: 220 },
-                    { label: '500 جم', price: 420 }
-                ]
+                        "id": 5,
+                        "name": "صقعي سعودي",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 780
+                                    }
+                        ]
             },
             {
-                id: 6,
-                name: '%عسل سدر جبلي أصلي 100',
-                category: 'honey-oils',
-                categoryName: 'عسل نحل وزيوت',
-                badge: 'مفحوص مخبرياً',
-                desc: 'عسل سدر طبيعي خام بقوام كثيف ورائحة زكية، غني بمضادات الأكسدة والمناعة.',
-                image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 جم', price: 420 },
-                    { label: '1 كيلو', price: 790 }
-                ]
+                        "id": 6,
+                        "name": "دقلة نور الليبية",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "5 كيلو",
+                                                "price": 850
+                                    }
+                        ]
             },
             {
-                id: 7,
-                name: 'زيت زيتون بكر ممتاز (عصرة أولى)',
-                category: 'honey-oils',
-                categoryName: 'عسل نحل وزيوت',
-                badge: 'عصر على البارد',
-                desc: 'زيت زيتون طبيعي نقي بحموضة أقل من 0.5%، مثالي للصحة والمأكولات.',
-                image: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 مل', price: 260 },
-                    { label: '1 لتر', price: 490 }
-                ]
+                        "id": 7,
+                        "name": "دقلة نور الليبية",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "3 كيلو",
+                                                "price": 525
+                                    }
+                        ]
             },
             {
-                id: 8,
-                name: 'زيت سمسم بلدي معصور على البارد',
-                category: 'honey-oils',
-                categoryName: 'عسل نحل وزيوت',
-                badge: 'نقي 100%',
-                desc: 'مستخلص من أجود بذور السمسم المحمصة خفيفاً، غني بالفيتامينات والمعادن.',
-                image: 'https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '250 مل', price: 140 },
-                    { label: '500 مل', price: 260 }
-                ]
+                        "id": 8,
+                        "name": "رطب سكري القصيم فاخر",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 180
+                                    }
+                        ]
             },
             {
-                id: 9,
-                name: 'قهوة عربية بالهيل والزعفران',
-                category: 'coffee',
-                categoryName: 'بن وقهوة عربي',
-                badge: 'خلطة صهيمان',
-                desc: 'بن هرري أشقر محمص بدرجة مثالية وممزوج بالهيل الفاخر والزعفران والقرنفل.',
-                image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '250 جم', price: 150 },
-                    { label: '500 جم', price: 280 },
-                    { label: '1 كيلو', price: 540 }
-                ]
+                        "id": 9,
+                        "name": "مفتل القصيم",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو قائم",
+                                                "price": 220
+                                    }
+                        ]
             },
             {
-                id: 10,
-                name: 'بن يمني خولاني محمص وسط',
-                category: 'coffee',
-                categoryName: 'بن وقهوة عربي',
-                badge: 'محصول فاخر',
-                desc: 'حبوب البن اليمني الأصيل بإيحاءات الشوكولاتة والمكسرات وقوام غني متوازن.',
-                image: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '250 جم', price: 190 },
-                    { label: '500 جم', price: 360 }
-                ]
+                        "id": 10,
+                        "name": "صفاوي المدينة",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو قائم",
+                                                "price": 220
+                                    }
+                        ]
             },
             {
-                id: 11,
-                name: 'كليجا قصيمية بالدبس والهيل',
-                category: 'gulf',
-                categoryName: 'منتجات خليجية',
-                badge: 'تراث خليجي',
-                desc: 'أقراص الكليجا المقرمشة المحشوة بدبس التمر الطبيعي والهيل والليمون الأسود.',
-                image: 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: 'علبة وسط (12 حبة)', price: 145 },
-                    { label: 'علبة كبيرة (24 حبة)', price: 270 }
-                ]
+                        "id": 11,
+                        "name": "دقلة نور",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو قائم",
+                                                "price": 200
+                                    }
+                        ]
             },
             {
-                id: 12,
-                name: 'معمول بالتمر الفاخر والسمسم',
-                category: 'gulf',
-                categoryName: 'منتجات خليجية',
-                badge: 'هش وطازج',
-                desc: 'معمول فاخر محضر بالسمن الطبيعي ومحشو بأجود معجون التمر السكري والسمسم.',
-                image: 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=600&q=80',
-                weights: [
-                    { label: '500 جم', price: 135 },
-                    { label: '1 كيلو', price: 250 }
-                ]
+                        "id": 12,
+                        "name": "خضري سعودي",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو قائم",
+                                                "price": 200
+                                    }
+                        ]
+            },
+            {
+                        "id": 13,
+                        "name": "مجدول مصري",
+                        "category": "dates",
+                        "categoryName": "التمور",
+                        "badge": "",
+                        "desc": "منتج من كتالوج تمور صهيمان. راجعي تفاصيل العبوة والسعر قبل تأكيد الطلب.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو قائم",
+                                                "price": 250
+                                    }
+                        ]
+            },
+            {
+                        "id": 14,
+                        "name": "كاجو محمص",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 245
+                                    }
+                        ]
+            },
+            {
+                        "id": 15,
+                        "name": "فستق محمص",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 320
+                                    }
+                        ]
+            },
+            {
+                        "id": 16,
+                        "name": "لوز محمص",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 210
+                                    }
+                        ]
+            },
+            {
+                        "id": 17,
+                        "name": "لوز نيئ",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 200
+                                    }
+                        ]
+            },
+            {
+                        "id": 18,
+                        "name": "عين جمل",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 19,
+                        "name": "بندق محمص",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 280
+                                    }
+                        ]
+            },
+            {
+                        "id": 20,
+                        "name": "بندق نيئ",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 245
+                                    }
+                        ]
+            },
+            {
+                        "id": 21,
+                        "name": "بيكان حصى",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 300
+                                    }
+                        ]
+            },
+            {
+                        "id": 22,
+                        "name": "بيكان مقشر",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 390
+                                    }
+                        ]
+            },
+            {
+                        "id": 23,
+                        "name": "كاجو مشوي",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 260
+                                    }
+                        ]
+            },
+            {
+                        "id": 24,
+                        "name": "مكاديميا حصى",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 210
+                                    }
+                        ]
+            },
+            {
+                        "id": 25,
+                        "name": "مشكل مكسرات صهيمان",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 280
+                                    }
+                        ]
+            },
+            {
+                        "id": 26,
+                        "name": "مشكل مكسرات بريميوم",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 260
+                                    }
+                        ]
+            },
+            {
+                        "id": 27,
+                        "name": "لوز برازيلي",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "100 جرام",
+                                                "price": 180
+                                    }
+                        ]
+            },
+            {
+                        "id": 28,
+                        "name": "بذور يقطين",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو",
+                                                "price": 360
+                                    }
+                        ]
+            },
+            {
+                        "id": 29,
+                        "name": "فول سوداني نكهات",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 30,
+                        "name": "فول سوداني أسواني",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 31,
+                        "name": "فول سوداني مدخن",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 32,
+                        "name": "ذرة نكهات",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 60
+                                    }
+                        ]
+            },
+            {
+                        "id": 33,
+                        "name": "لب أبيض",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 95
+                                    }
+                        ]
+            },
+            {
+                        "id": 34,
+                        "name": "لب سوبر",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 35,
+                        "name": "لب سوري",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 60
+                                    }
+                        ]
+            },
+            {
+                        "id": 36,
+                        "name": "مقرمشات صينية",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 85
+                                    }
+                        ]
+            },
+            {
+                        "id": 37,
+                        "name": "مزيكا مقرمشات",
+                        "category": "nuts",
+                        "categoryName": "مكسرات وتسالي",
+                        "badge": "",
+                        "desc": "منتج من قسم المكسرات والتسالي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 38,
+                        "name": "بن سوبر فاتح (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 150
+                                    }
+                        ]
+            },
+            {
+                        "id": 39,
+                        "name": "بن سوبر فاتح (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 160
+                                    }
+                        ]
+            },
+            {
+                        "id": 40,
+                        "name": "بن سبيشيال وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 160
+                                    }
+                        ]
+            },
+            {
+                        "id": 41,
+                        "name": "بن سبيشيال وسط (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 42,
+                        "name": "بن برازيلي وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 43,
+                        "name": "بن برازيلي وسط (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 180
+                                    }
+                        ]
+            },
+            {
+                        "id": 44,
+                        "name": "بن كولومبي ذهبي (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 245
+                                    }
+                        ]
+            },
+            {
+                        "id": 45,
+                        "name": "بن كولومبي ذهبي (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 255
+                                    }
+                        ]
+            },
+            {
+                        "id": 46,
+                        "name": "بن يمني ذهبي (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 350
+                                    }
+                        ]
+            },
+            {
+                        "id": 47,
+                        "name": "بن رواندي وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 215
+                                    }
+                        ]
+            },
+            {
+                        "id": 48,
+                        "name": "بن رواندي وسط (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 225
+                                    }
+                        ]
+            },
+            {
+                        "id": 49,
+                        "name": "بن هراري وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 205
+                                    }
+                        ]
+            },
+            {
+                        "id": 50,
+                        "name": "بن هراري وسط (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 215
+                                    }
+                        ]
+            },
+            {
+                        "id": 51,
+                        "name": "بن هندي أرابيكا وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 215
+                                    }
+                        ]
+            },
+            {
+                        "id": 52,
+                        "name": "بن هندي أرابيكا وسط (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 225
+                                    }
+                        ]
+            },
+            {
+                        "id": 53,
+                        "name": "بن برازيلي غامق (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 215
+                                    }
+                        ]
+            },
+            {
+                        "id": 54,
+                        "name": "بن برازيلي غامق (محوج)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 225
+                                    }
+                        ]
+            },
+            {
+                        "id": 55,
+                        "name": "قهوة عربي",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 250
+                                    }
+                        ]
+            },
+            {
+                        "id": 56,
+                        "name": "بن حبشي وسط (سادة)",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 57,
+                        "name": "سبريسو",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 190
+                                    }
+                        ]
+            },
+            {
+                        "id": 58,
+                        "name": "قهوة فرنسية سادة",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 100
+                                    }
+                        ]
+            },
+            {
+                        "id": 59,
+                        "name": "قهوة فرنسية بندق",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 100
+                                    }
+                        ]
+            },
+            {
+                        "id": 60,
+                        "name": "بن أخضر تخسيس",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 150
+                                    }
+                        ]
+            },
+            {
+                        "id": 61,
+                        "name": "خلطة القصيم",
+                        "category": "coffee",
+                        "categoryName": "البن والقهوة",
+                        "badge": "",
+                        "desc": "من اختيارات البن والقهوة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة 125 جرام",
+                                                "price": 110
+                                    }
+                        ]
+            },
+            {
+                        "id": 62,
+                        "name": "عسل زهور البرسيم",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 120
+                                    }
+                        ]
+            },
+            {
+                        "id": 63,
+                        "name": "عسل زهور البرسيم",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كجم",
+                                                "price": 230
+                                    }
+                        ]
+            },
+            {
+                        "id": 64,
+                        "name": "عسل موالح",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 65,
+                        "name": "عسل موالح",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو",
+                                                "price": 260
+                                    }
+                        ]
+            },
+            {
+                        "id": 66,
+                        "name": "عسل زعتر",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو",
+                                                "price": 260
+                                    }
+                        ]
+            },
+            {
+                        "id": 67,
+                        "name": "عسل ينسون",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 68,
+                        "name": "عسل كراوية",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 69,
+                        "name": "عسل بردقوش",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 70,
+                        "name": "عسل شمر",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 190
+                                    }
+                        ]
+            },
+            {
+                        "id": 71,
+                        "name": "عسل سدر مصري",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 450
+                                    }
+                        ]
+            },
+            {
+                        "id": 72,
+                        "name": "عسل حبة البركة والأعشاب",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 73,
+                        "name": "عسل مكسرات",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 220
+                                    }
+                        ]
+            },
+            {
+                        "id": 74,
+                        "name": "شمع بالعسل",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 140
+                                    }
+                        ]
+            },
+            {
+                        "id": 75,
+                        "name": "شمع بالعسل",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 كيلو",
+                                                "price": 250
+                                    }
+                        ]
+            },
+            {
+                        "id": 76,
+                        "name": "مختوم فلسطيني",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 جرام",
+                                                "price": 290
+                                    }
+                        ]
+            },
+            {
+                        "id": 77,
+                        "name": "مختوم فلسطيني",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "900 جرام",
+                                                "price": 480
+                                    }
+                        ]
+            },
+            {
+                        "id": 78,
+                        "name": "عسل أسود",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "950 جرام",
+                                                "price": 50
+                                    }
+                        ]
+            },
+            {
+                        "id": 79,
+                        "name": "عسل أسود",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "2 كيلو",
+                                                "price": 95
+                                    }
+                        ]
+            },
+            {
+                        "id": 80,
+                        "name": "عسل أسود",
+                        "category": "honey",
+                        "categoryName": "العسل والطحينة",
+                        "badge": "",
+                        "desc": "من منتجات العسل والطحينة المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "400 جرام",
+                                                "price": 25
+                                    }
+                        ]
+            },
+            {
+                        "id": 81,
+                        "name": "وش الحلة جوز هند وزبيب",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 82,
+                        "name": "وش الحلة قرفة",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 83,
+                        "name": "وش الحلة سادة",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 125
+                                    }
+                        ]
+            },
+            {
+                        "id": 84,
+                        "name": "وش الحلة سيجار عادي",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 140
+                                    }
+                        ]
+            },
+            {
+                        "id": 85,
+                        "name": "وش الحلة فستق",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 190
+                                    }
+                        ]
+            },
+            {
+                        "id": 86,
+                        "name": "وش الحلة شوكولاتة",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 87,
+                        "name": "وش الحلة سبريسو",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 160
+                                    }
+                        ]
+            },
+            {
+                        "id": 88,
+                        "name": "وش الحلة لوز",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 89,
+                        "name": "وش الحلة بندق",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 90,
+                        "name": "وش الحلة عين الجمل",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 91,
+                        "name": "وش الحلة شوكولاتة بندق",
+                        "category": "halawa",
+                        "categoryName": "حلاوة وش الحلة",
+                        "badge": "",
+                        "desc": "من تشكيلة حلاوة وش الحلة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "علبة",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 92,
+                        "name": "زيت دهن النعام",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 70
+                                    }
+                        ]
+            },
+            {
+                        "id": 93,
+                        "name": "زيت نعناع",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 94,
+                        "name": "زيت كافور",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 40
+                                    }
+                        ]
+            },
+            {
+                        "id": 95,
+                        "name": "زيت زيتون",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 مللي",
+                                                "price": 150
+                                    }
+                        ]
+            },
+            {
+                        "id": 96,
+                        "name": "زيت حلبة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 97,
+                        "name": "زيت جينسينج",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 90
+                                    }
+                        ]
+            },
+            {
+                        "id": 98,
+                        "name": "زيت جوجوبا",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 99,
+                        "name": "زيت جرجير",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 40
+                                    }
+                        ]
+            },
+            {
+                        "id": 100,
+                        "name": "زيت سمسم",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 40
+                                    }
+                        ]
+            },
+            {
+                        "id": 101,
+                        "name": "زيت شجرة الشاي",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 102,
+                        "name": "زيت لوز حلو",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 103,
+                        "name": "زيت ورد",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 104,
+                        "name": "زيت جوز الهند",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 105,
+                        "name": "زيت لوز مر",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 106,
+                        "name": "زيت النخاع",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 107,
+                        "name": "زيت إكليل الجبل",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 108,
+                        "name": "زيت ليمون",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 50
+                                    }
+                        ]
+            },
+            {
+                        "id": 109,
+                        "name": "زيت حبة البركة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 45
+                                    }
+                        ]
+            },
+            {
+                        "id": 110,
+                        "name": "زيت السعد",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 50
+                                    }
+                        ]
+            },
+            {
+                        "id": 111,
+                        "name": "زيت الأملج",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 65
+                                    }
+                        ]
+            },
+            {
+                        "id": 112,
+                        "name": "زيت اللافندر",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 50
+                                    }
+                        ]
+            },
+            {
+                        "id": 113,
+                        "name": "زيت بذر الكتان",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 مل",
+                                                "price": 110
+                                    }
+                        ]
+            },
+            {
+                        "id": 114,
+                        "name": "زيت زيتون الأرض المباركة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 مل",
+                                                "price": 200
+                                    }
+                        ]
+            },
+            {
+                        "id": 115,
+                        "name": "زيت حبة البركة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 مل",
+                                                "price": 340
+                                    }
+                        ]
+            },
+            {
+                        "id": 116,
+                        "name": "زيت قرع عسل",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 60
+                                    }
+                        ]
+            },
+            {
+                        "id": 117,
+                        "name": "زيت السمسم",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 مل",
+                                                "price": 170
+                                    }
+                        ]
+            },
+            {
+                        "id": 118,
+                        "name": "زبدة شيا بيضاء",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 85
+                                    }
+                        ]
+            },
+            {
+                        "id": 119,
+                        "name": "زيت الزيتون الأرض المباركة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "1 لتر",
+                                                "price": 780
+                                    }
+                        ]
+            },
+            {
+                        "id": 120,
+                        "name": "زيت زيتون الأرض المباركة",
+                        "category": "oils",
+                        "categoryName": "زيوت طبيعية",
+                        "badge": "",
+                        "desc": "من مجموعة الزيوت الطبيعية المتاحة في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "500 مل",
+                                                "price": 390
+                                    }
+                        ]
+            },
+            {
+                        "id": 121,
+                        "name": "صابون الحنة والصبار",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 122,
+                        "name": "صابون حلبي بزيت الزيتون وحبة البركة",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 123,
+                        "name": "صابون اللبان والزيوت الطبيعية",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 124,
+                        "name": "صابون طبيعي بخلاصة الكركم",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 125,
+                        "name": "صابون جلسرين شانة",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 126,
+                        "name": "صابون طبيعي بزيت الزيتون",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 90
+                                    }
+                        ]
+            },
+            {
+                        "id": 127,
+                        "name": "صابون حلبي بزيت الليمون والريحان",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 128,
+                        "name": "صابون طبيعي بزيت اللافندر",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 80
+                                    }
+                        ]
+            },
+            {
+                        "id": 129,
+                        "name": "صابون أطفال PAKSA",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 100
+                                    }
+                        ]
+            },
+            {
+                        "id": 130,
+                        "name": "صابون طبيعي بزيت الكاموميل وشجرة الشاي",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 75
+                                    }
+                        ]
+            },
+            {
+                        "id": 131,
+                        "name": "صابون حلبي شانة",
+                        "category": "soap",
+                        "categoryName": "صابون طبيعي",
+                        "badge": "",
+                        "desc": "من مجموعة الصابون الطبيعي في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "قطعة",
+                                                "price": 55
+                                    }
+                        ]
+            },
+            {
+                        "id": 132,
+                        "name": "من وسلوى",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "الكيلو",
+                                                "price": 720
+                                    }
+                        ]
+            },
+            {
+                        "id": 133,
+                        "name": "فواكه طرية مجففة",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "ربع كيلو",
+                                                "price": 185
+                                    }
+                        ]
+            },
+            {
+                        "id": 134,
+                        "name": "فواكه مقرمشة مجففة بالتبريد",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 260
+                                    }
+                        ]
+            },
+            {
+                        "id": 135,
+                        "name": "خضروات مجففة مقرمشة",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "100 جرام",
+                                                "price": 160
+                                    }
+                        ]
+            },
+            {
+                        "id": 136,
+                        "name": "مشروم مجفف (برطمان)",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "100 جرام",
+                                                "price": 130
+                                    }
+                        ]
+            },
+            {
+                        "id": 137,
+                        "name": "كاندي مشكل (برطمان)",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "125 جرام",
+                                                "price": 50
+                                    }
+                        ]
+            },
+            {
+                        "id": 138,
+                        "name": "كاندي مشكل (برطمان)",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "250 جرام",
+                                                "price": 100
+                                    }
+                        ]
+            },
+            {
+                        "id": 139,
+                        "name": "حمر بالشوائب سادة",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 650
+                                    }
+                        ]
+            },
+            {
+                        "id": 140,
+                        "name": "لارش كاندي أو كراميل",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "بالكيلو",
+                                                "price": 250
+                                    }
+                        ]
+            },
+            {
+                        "id": 141,
+                        "name": "سبائك شوكليت",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "الكيلو",
+                                                "price": 480
+                                    }
+                        ]
+            },
+            {
+                        "id": 142,
+                        "name": "فراولة شوكليت",
+                        "category": "misc",
+                        "categoryName": "منوعات",
+                        "badge": "",
+                        "desc": "من قسم المنوعات في كتالوج تمور صهيمان.",
+                        "image": "",
+                        "weights": [
+                                    {
+                                                "label": "عبوة",
+                                                "price": 100
+                                    }
+                        ]
             }
-        ];
+];
+
+        // ربط كل منتج بصورة مناسبة لنوعه قبل عرض البطاقات والتفاصيل.
+        products.forEach(product => { product.image = getProductImage(product); });
 
         // حالة التطبيق
         let selectedCategory = 'all';
@@ -1273,14 +3440,14 @@
                              onclick="openProductDetails(${product.id})" role="button" tabindex="0"
                              onkeydown="if(event.key==='Enter' || event.key===' '){event.preventDefault();openProductDetails(${product.id});}">
                         <div>
-                            <!-- صورة المنتج + الشارة -->
-                            <div class="relative h-56 overflow-hidden bg-ivory-dark">
-                                <img src="${product.image}" alt="${product.name}"
-                                     onerror="this.src='https://placehold.co/600x450/F3EFE4/062814?text=${encodeURIComponent(product.name)}'"
-                                     class="w-full h-full object-cover hover:scale-105 transition duration-500">
-                                <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-royal-dark/95 text-gold-light border border-gold/40 text-base font-bold backdrop-blur-xs">
-                                    ${product.badge}
-                                </span>
+                            <div class="relative h-56 overflow-hidden bg-gradient-to-br from-[#f7f2e7] to-[#e9dfc9]">
+                                <img src="${product.image}" alt="${product.categoryName} - ${product.name}" loading="lazy"
+                                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                                     class="w-full h-full object-cover">
+                                <div style="display:none" class="absolute inset-0 flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#f7f2e7] to-[#e9dfc9]">
+                                    <span class="text-6xl" aria-hidden="true">${getProductCategoryIcon(product)}</span>
+                                    <span class="text-sm font-bold text-royal-dark/65">${product.categoryName}</span>
+                                </div>
                                 <span class="absolute bottom-3 left-3 px-2.5 py-0.5 rounded-lg bg-white/95 text-royal-dark text-[11px] font-bold border border-gold/25">
                                     ${product.categoryName}
                                 </span>
@@ -1322,8 +3489,20 @@
         function openProductDetails(productId) {
             const product = products.find(p => p.id === productId);
             if (!product) return;
-            document.getElementById('detail-product-image').src = product.image;
-            document.getElementById('detail-product-image').alt = product.name;
+            const detailImage = document.getElementById('detail-product-image');
+            const detailPlaceholder = document.getElementById('detail-product-placeholder');
+            if (product.image) {
+                detailImage.src = product.image;
+                detailImage.alt = product.name;
+                detailImage.classList.remove('hidden');
+                detailPlaceholder.classList.add('hidden');
+            } else {
+                detailImage.removeAttribute('src');
+                detailImage.alt = '';
+                detailImage.classList.add('hidden');
+                detailPlaceholder.classList.remove('hidden');
+                document.getElementById('detail-product-icon').textContent = getProductCategoryIcon(product);
+            }
             document.getElementById('detail-product-name').textContent = product.name;
             document.getElementById('detail-product-category').textContent = product.categoryName;
             document.getElementById('detail-product-desc').textContent = product.desc;
@@ -1414,6 +3593,7 @@
             } else {
                 cart.push({
                     cartItemId,
+                    productId: product.id,
                     name: product.name,
                     weight: formattedWeight,
                     basePrice: weightObj.price,
@@ -1493,7 +3673,7 @@
 
                 itemsList.innerHTML = cart.map(item => `
                     <div class="bg-white p-3.5 rounded-2xl border border-gold/30 flex items-center gap-3 shadow-xs">
-                        <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 border border-gold/20">
+                        <span class="w-16 h-16 rounded-xl shrink-0 border border-gold/20 bg-ivory-dark flex items-center justify-center text-2xl" aria-hidden="true">${getProductCategoryIcon(products.find(p => p.id === item.productId) || {category:'variety'})}</span>
                         <div class="flex-1 min-w-0">
                             <h5 class="font-bold text-sm text-royal-dark truncate">${item.name}</h5>
                             <span class="text-base text-royal-dark/60 block">${formatUnitLabel(item.weight)}</span>
@@ -1523,10 +3703,10 @@
 
             const statusText = document.getElementById('shipping-status-text');
             if (percent >= 100) {
-                statusText.innerHTML = `<span class="text-emerald-700"><i class="fa-solid fa-circle-check"></i> مبروك! حصلت على شحن مجاني لطلبك</span>`;
+                statusText.innerHTML = `<span class="text-emerald-700"><i class="fa-solid fa-circle-check"></i> تم استيفاء الحد الأدنى للطلب</span>`;
             } else {
                 const remaining = Math.ceil(threshold - currentConvertedTotal);
-                statusText.textContent = `أضف منتجات بقيمة ${toArabicDigits(remaining.toLocaleString('en-US'))} ${cfg.symbol} للحصول على شحن مجاني!`;
+                statusText.textContent = `أضف منتجات بقيمة ${toArabicDigits(remaining.toLocaleString('en-US'))} ${cfg.symbol} للوصول إلى الحد الأدنى للطلب`;
             }
         }
 
@@ -1547,37 +3727,64 @@
         function showCheckoutForm() {
             document.getElementById('checkout-form').classList.remove('hidden');
             document.getElementById('proceed-checkout-btn').classList.add('hidden');
+            updateCheckoutTotals();
             document.getElementById('checkout-form').scrollIntoView({ behavior: 'smooth' });
         }
 
         // إرسال وتأكيد الطلب
         function submitOrder(e) {
             e.preventDefault();
-            const name = document.getElementById('cust-name').value;
-            const phone = document.getElementById('cust-phone').value;
-            const address = document.getElementById('cust-address').value;
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
             const payment = document.getElementById('cust-payment').value;
+            const regionSelect = document.getElementById('cust-shipping-region');
+            const region = regionSelect.value;
+            const regionLabel = regionSelect.options[regionSelect.selectedIndex]?.text || '';
+            const shippingCost = getShippingCost();
             const subtotalBase = cart.reduce((sum, item) => sum + (item.basePrice * item.qty), 0);
 
+            if (!cart.length) {
+                showToast('السلة فارغة، أضف المنتجات أولاً');
+                return;
+            }
+            if (subtotalBase < MINIMUM_ORDER_EGP) {
+                showToast(`الحد الأدنى للطلب ${MINIMUM_ORDER_EGP.toLocaleString('en-US')} ج.م قبل الشحن`);
+                updateCheckoutTotals();
+                return;
+            }
+            if (!region || shippingCost === null) {
+                showToast('يرجى اختيار منطقة التوصيل');
+                return;
+            }
 
-
-            // إنشاء رقم طلب عشوائي
             const orderId = `#SH-${Math.floor(1000 + Math.random() * 9000)}`;
             document.getElementById('order-number').textContent = orderId;
 
-            // تجهيز رسالة واتساب مفصلة بالطلب
-            const itemsSummary = cart.map(i => `• ${i.name} (${formatUnitLabel(i.weight)}) × ${i.qty} = ${formatPrice(i.basePrice * i.qty)}`).join('%0A');
-            const waText = `*طلب جديد من متجر تمور صهيمان (تمور آند مووور)* ${orderId}%0A` +
-                           `*العميل:* ${name}%0A` +
-                           `*الهاتف:* ${phone}%0A` +
-                           `*العنوان:* ${address}%0A` +
-                           `*طريقة الدفع:* ${payment}%0A%0A` +
-                           `*المنتجات:*%0A${itemsSummary}%0A%0A` +
-                           `*الإجمالي:* ${formatPrice(subtotalBase)}`;
+            const itemsSummary = cart.map(i =>
+                `• ${i.name} (${formatUnitLabel(i.weight)}) × ${i.qty} = ${formatPrice(i.basePrice * i.qty)}`
+            ).join('\\n');
 
-            document.getElementById('whatsapp-order-link').href = `https://wa.me/201011955242?text=${waText}`;
+            const total = subtotalBase + shippingCost;
+            const message = [
+                `*طلب جديد من متجر تمور صهيمان (تمور آند مووور)* ${orderId}`,
+                `*العميل:* ${name}`,
+                `*الهاتف:* ${phone}`,
+                `*منطقة الشحن:* ${regionLabel}`,
+                `*العنوان:* ${address}`,
+                `*طريقة الدفع:* ${payment}`,
+                '',
+                '*المنتجات:*',
+                itemsSummary,
+                '',
+                `*المجموع الفرعي:* ${formatPrice(subtotalBase)}`,
+                `*الشحن:* ${formatPrice(shippingCost)}`,
+                `*الإجمالي شامل الشحن:* ${formatPrice(total)}`
+            ].join('\\n');
 
-            // إخفاء النموذج وعرض رسالة النجاح
+            document.getElementById('whatsapp-order-link').href =
+                `https://wa.me/201011955242?text=${encodeURIComponent(message)}`;
+
             document.getElementById('cart-items-list').classList.add('hidden');
             document.getElementById('checkout-form').classList.add('hidden');
             document.getElementById('cart-footer').classList.add('hidden');
@@ -1642,6 +3849,8 @@
             localizeStaticUnits();
             renderProducts();
             updateCartUI();
+            updateCheckoutTotals();
+            initializeReviews();
             document.getElementById('cust-payment').addEventListener('change', updatePaymentGuidance);
         });
     </script>
