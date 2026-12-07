@@ -357,7 +357,126 @@
                 font-size: 1.9rem !important;
             }
         }
-    </style>
+    
+
+        /* تحسين إضافي للموبايل: تكبير العناصر وجعل القوائم تملأ الشاشة بالكامل */
+        @media (max-width: 640px) {
+            body { font-size: 16.5px; }
+            p, li, label, input, select, textarea { font-size: 15.5px; }
+
+            /* القائمة العلوية: طبقة مستقلة بكامل عرض وارتفاع شاشة الهاتف */
+            #mobile-menu:not(.hidden) {
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                height: 100vh !important;
+                height: 100dvh !important;
+                max-height: 100dvh !important;
+                z-index: 100 !important;
+                overflow-y: auto !important;
+                overscroll-behavior: contain;
+                box-sizing: border-box !important;
+                padding: max(2rem, env(safe-area-inset-top)) 1.25rem max(2rem, env(safe-area-inset-bottom)) !important;
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: center !important;
+                gap: 1rem !important;
+                background: #062814 !important;
+            }
+            #mobile-menu a {
+                width: 100% !important;
+                min-height: 3.8rem !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                text-align: center !important;
+                font-size: 1.2rem !important;
+                line-height: 1.6 !important;
+                padding: 1rem 1.1rem !important;
+                border: 1px solid rgba(212,175,55,.35) !important;
+                border-radius: 1rem !important;
+                box-sizing: border-box !important;
+            }
+
+            /* سلة المشتريات ونموذج بيانات العميل: شاشة كاملة */
+            #cart-drawer {
+                position: fixed !important;
+                inset: 0 !important;
+                width: 100vw !important;
+                max-width: none !important;
+                height: 100vh !important;
+                height: 100dvh !important;
+                max-height: 100dvh !important;
+                border-radius: 0 !important;
+                border-left: 0 !important;
+                border-right: 0 !important;
+                box-sizing: border-box !important;
+            }
+            #cart-drawer > div:first-child {
+                padding: 1rem 1.1rem !important;
+                min-height: 4.6rem !important;
+            }
+            #cart-drawer > div:first-child h3 {
+                font-size: 1.65rem !important;
+            }
+            #cart-body {
+                padding: 1.15rem !important;
+                padding-bottom: max(1.25rem, env(safe-area-inset-bottom)) !important;
+            }
+            #checkout-form {
+                width: 100% !important;
+                max-width: none !important;
+                gap: 1rem !important;
+                padding-top: 1.1rem !important;
+            }
+            #checkout-form h4 {
+                font-size: 1.25rem !important;
+            }
+            #checkout-form label {
+                display: block !important;
+                font-size: 1.05rem !important;
+                line-height: 1.7 !important;
+                margin-bottom: .4rem !important;
+            }
+            #checkout-form input,
+            #checkout-form select,
+            #checkout-form textarea {
+                width: 100% !important;
+                min-height: 3.35rem !important;
+                font-size: 1.05rem !important;
+                line-height: 1.6 !important;
+                padding: .85rem 1rem !important;
+                border-radius: .9rem !important;
+                box-sizing: border-box !important;
+            }
+            #checkout-form textarea {
+                min-height: 6rem !important;
+            }
+            #checkout-form button[type="submit"] {
+                min-height: 3.6rem !important;
+                font-size: 1.08rem !important;
+                margin-bottom: .5rem !important;
+            }
+            #cart-footer {
+                padding: 1rem 1.15rem !important;
+                padding-bottom: max(1rem, env(safe-area-inset-bottom)) !important;
+            }
+            #cart-footer button {
+                min-height: 3.5rem !important;
+                font-size: 1.05rem !important;
+            }
+
+            /* زيادة بسيطة إضافية في حجم النصوص والصور وبطاقات المنتجات */
+            .product-card h3 { font-size: 1.25rem !important; }
+            .product-card p { font-size: 1.02rem !important; }
+            .product-card .text-xl { font-size: 1.45rem !important; }
+            .product-card button, #category-tabs button { font-size: 1.02rem !important; }
+            .product-card > div:first-child > div:first-child { height: 17rem !important; }
+            #mobile-search-input { font-size: 1.08rem !important; min-height: 3.2rem !important; }
+            .whatsapp-pulse { width: 3.9rem !important; height: 3.9rem !important; font-size: 2rem !important; }
+        }
+
+</style>
     
 </head>
 <body class="antialiased selection:bg-gold selection:text-royal-dark">
