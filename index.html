@@ -476,6 +476,70 @@
             .whatsapp-pulse { width: 3.9rem !important; height: 3.9rem !important; font-size: 2rem !important; }
         }
 
+
+        /* تكبير إضافي بدرجتين إلى ثلاث على شاشات الموبايل مع الحفاظ على القوائم بكامل الشاشة */
+        @media (max-width: 640px) {
+            body { font-size: 18px !important; }
+            p, li, label, input, select, textarea { font-size: 17px !important; }
+
+            /* قائمة التنقل العلوية */
+            #mobile-menu:not(.hidden) {
+                padding: max(2.4rem, env(safe-area-inset-top)) 1.4rem max(2.4rem, env(safe-area-inset-bottom)) !important;
+                gap: 1.25rem !important;
+            }
+            #mobile-menu a {
+                min-height: 4.5rem !important;
+                font-size: 1.4rem !important;
+                line-height: 1.65 !important;
+                padding: 1.2rem 1.25rem !important;
+                border-radius: 1.1rem !important;
+            }
+
+            /* قائمة السلة ونموذج إدخال بيانات العميل */
+            #cart-drawer > div:first-child {
+                min-height: 5.2rem !important;
+                padding: 1.2rem 1.3rem !important;
+            }
+            #cart-drawer > div:first-child h3 { font-size: 1.9rem !important; }
+            #cart-body { padding: 1.4rem !important; }
+            #checkout-form { gap: 1.25rem !important; padding-top: 1.3rem !important; }
+            #checkout-form h4 { font-size: 1.5rem !important; }
+            #checkout-form label {
+                font-size: 1.2rem !important;
+                line-height: 1.75 !important;
+                margin-bottom: .5rem !important;
+            }
+            #checkout-form input,
+            #checkout-form select,
+            #checkout-form textarea {
+                min-height: 4rem !important;
+                font-size: 1.2rem !important;
+                line-height: 1.65 !important;
+                padding: 1rem 1.15rem !important;
+                border-radius: 1rem !important;
+            }
+            #checkout-form textarea { min-height: 7rem !important; }
+            #checkout-form button[type="submit"],
+            #cart-footer button {
+                min-height: 4.2rem !important;
+                font-size: 1.2rem !important;
+            }
+            #cart-footer { padding: 1.2rem 1.3rem !important; }
+
+            /* المنتجات والبحث والتصنيفات */
+            .product-card h3 { font-size: 1.42rem !important; line-height: 1.55 !important; }
+            .product-card p { font-size: 1.16rem !important; line-height: 1.65 !important; }
+            .product-card .text-xl { font-size: 1.65rem !important; }
+            .product-card button, #category-tabs button {
+                font-size: 1.16rem !important;
+                min-height: 3.6rem !important;
+                padding: .85rem 1rem !important;
+            }
+            .product-card > div:first-child > div:first-child { height: 19rem !important; }
+            #mobile-search-input { font-size: 1.2rem !important; min-height: 3.8rem !important; }
+            .whatsapp-pulse { width: 4.3rem !important; height: 4.3rem !important; font-size: 2.2rem !important; }
+        }
+
 </style>
     
 </head>
